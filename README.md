@@ -55,9 +55,9 @@ Don't scroll 375 bots. Copy the prompt from [grokbots.trade](https://grokbots.tr
 
 ## Where to trade
 
-The memecoin and perps bots here need an exchange account. I trade on Fomo: memecoins and perps in one app. No account yet? [Sign up through this link](https://fomo.family/r/savipww) first, then add the bots.
+The memecoin and perps bots here need an exchange account. I trade on Fomo: memecoins and perps in one app. No account yet? [Sign up through this link](https://fomo.family/r/savipww) first, then add the bots: 10% off trading fees for life (0.45% instead of 0.50%, if you sign up through it before your first trade).
 
-The prediction market bots work with Polymarket. No account yet? [Sign up on Polymarket through this link](https://polymarket.com/?r=grokbots) first.
+The prediction market bots work with Polymarket. No account yet? [Sign up on Polymarket through this link](https://polymarket.com/?r=grokbots) first. Limit orders pay zero fees on Polymarket.
 
 ## The list
 
