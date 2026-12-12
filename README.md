@@ -12,7 +12,7 @@ Every link checked. Every bot labeled by how it trades.
 [![Data license](https://img.shields.io/badge/data-CC0--1.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 [![Website](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=flat-square&labelColor=0a0a0a)](https://grokbots.trade)
 
-**[Trade memecoins and perps on Fomo](https://fomo.family/r/savipww)** · **[Prediction markets on Polymarket](https://polymarket.com/?r=grokbots)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
+**[Trade memecoins and perps on Fomo](https://fomo.family/r/savipww)** · **[Prediction markets on Polymarket](https://polymarket.com/?r=grokbots)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[AI trading desk for every model](https://aidesk.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
 
 </div>
 
