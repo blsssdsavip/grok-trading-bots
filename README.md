@@ -533,6 +533,6 @@ Missing a bot, or one is mislabeled? [Open an issue](../../issues/new) with its 
 
 ## License
 
-Data: [CC0-1.0](LICENSE). Bots and their faces belong to their authors. This list is not affiliated with xAI. Fomo and Polymarket links are the author's referral links. Not financial advice.
+Our curation (kinds, modes, link checks): [CC0-1.0](LICENSE). Bot names, descriptions and faces belong to their authors and to xAI, quoted to identify each bot, and are not covered by CC0. This list is not affiliated with xAI. Fomo and Polymarket links are the author's referral links. Not financial advice.
 
 <div align="center"><sub>Made by <a href="https://x.com/savipww">savipww</a> · <a href="https://grokbots.trade">grokbots.trade</a></sub></div>
