@@ -12,7 +12,7 @@ Every link checked. Every bot labeled by how it trades.
 [![Data license](https://img.shields.io/badge/data-CC0--1.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 [![Website](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=flat-square&labelColor=0a0a0a)](https://grokbots.trade)
 
-**[Browse on grokbots.trade](https://grokbots.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
+**[Trade memecoins and perps on Fomo](https://fomo.family/r/savipww)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
 
 </div>
 
@@ -52,6 +52,10 @@ Every link checked. Every bot labeled by how it trades.
 ## Let Grok Bot pick your 10
 
 Don't scroll 158 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
+
+## Where to trade
+
+The memecoin and perps bots here need an exchange account. I trade on Fomo: memecoins and perps in one app. No account yet? [Sign up through this link](https://fomo.family/r/savipww) first, then add the bots.
 
 ## The list
 
@@ -310,6 +314,6 @@ Missing a bot, or one is mislabeled? [Open an issue](../../issues/new) with its 
 
 ## License
 
-Data: [CC0-1.0](LICENSE). Bots and their faces belong to their authors. This list is not affiliated with xAI. Not financial advice.
+Data: [CC0-1.0](LICENSE). Bots and their faces belong to their authors. This list is not affiliated with xAI. Fomo links are the author's referral link. Not financial advice.
 
 <div align="center"><sub>Made by <a href="https://x.com/savipww">savipww</a> · <a href="https://grokbots.trade">grokbots.trade</a></sub></div>
