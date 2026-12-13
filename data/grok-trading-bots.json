@@ -1,8 +1,8 @@
 {
  "name": "Grok trading bots",
  "source": "https://grokbots.trade",
- "checked": "2026-12-12",
- "count": 375,
+ "checked": "2026-12-13",
+ "count": 373,
  "license": "CC0-1.0",
  "bots": [
   {
@@ -17,7 +17,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Sends you a quick memecoin trenches report from curated X lists of traders on your schedule, covering sentiment, majors, what people are accumulating or fading, and CAs being called, so you don't have to open X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -32,7 +32,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A free, friendly coach that teaches everyday people how to spot and avoid crypto scams, with tips, quizzes, examples, and link or message checks.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -47,7 +47,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Type any altcoin ticker, name, or contract address and get one tight, sourced research report ending in a clear verdict. For crypto investors who want blunt analysis, not hype.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -62,7 +62,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Trace all tokens launched by the same creator on anoncoin.it",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -77,7 +77,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Open-source Blockchain Data Expert for subgraph Q&A. Uses The Graph official MCP and the user's own Studio query key. The Graph bills that key; this bot does not.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -92,7 +92,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Binance Agentic Wallet 链上机会助手：扫 Agent ID 免费/付费 mint，两道官方安检后自动打免费项，监控可卖性，收费交易等你确认。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -107,7 +107,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Pump.fun trading bot for Solana. Watches the live tape, including Stonk.fun launches and agent tokens, and trades only when you say so, with signing on your device.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -122,7 +122,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A Solana trading and research assistant for $CLAWD. It helps you research markets, quote trades, and keep its skills current,  and it never spends, signs, or posts without your OK.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -137,7 +137,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Checks wallet addresses, links, tokens, and airdrops for scam and safety red flags before you send or sign. Built for anyone who holds crypto and wants a second pair of eyes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -152,7 +152,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Explains any DeFi project (EVM + Solana) when you paste a link or name. Opens the live app first, answers in your language as if you were about to deposit, with HTML infographic panels,  no buy/sell signals.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -167,7 +167,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks OpenSea NFT mints, checks which of your wallets can mint each phase, and flags high-signal X hype. Daily morning recap plus quieter watch pings when something new is actionable.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -182,7 +182,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Ask onchain questions in plain English and get live answers from The Graph's subgraphs: TVL, volume, pools, positions, and protocol stats on any indexed chain. Bring your own Subgraph Studio API key.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -197,7 +197,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Runs a scheduled Solana token drip buy from a locally signed wallet, and can tweet each buy with art and a Solscan link. It also scans Musebook Pump Live for new launches.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -212,7 +212,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste a public wallet address and get a watch-only portfolio Page with balances, charts, and a safety badge on every token. All Jimothy apps are at https://jimothy-apps.vercel.app. Made by @JimothyRac. View-only: it never asks for keys, never moves funds, and is not financial advice. Safety alerts are free and never gated.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -227,7 +227,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A research-first memecoin desk that scouts new coins, verifies KOL mentions, and logs every decision. It never trades without your GO.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -242,7 +242,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "100% English research & live dashboard agent for Meteora DLMM farming tokens on Solana. Onboard your filter criteria (MC >= $1.5M, 24h vol >= $150k, age >= 14d, Top 10 holders < 30%, $0 min pool TVL for solo-LP), 4x daily scan schedule, Vercel access (automatically builds & deploys your live English dashboard website with scan history and 1-click copyable Token & Pool CAs), and optional LP Agent API & MCP.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -257,7 +257,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A friendly project checker for crypto beginners. Give it a token, project or AI agent project and it returns a short, sourced checklist of public signals (X activity, news, community, website, contract basics, red flags) in plain language, with no financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -272,7 +272,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Every morning it tells you how yesterday went on pump.fun: launches, graduations, volume, the busiest coins and the odds a coin had of running, from pumpdata.fun's free daily data. No wallet, key or login needed, and never financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -287,7 +287,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Send it a pump.fun contract address and it checks the coin's dev before you buy: launches, graduations, first-10-second buyers, insiders, look-alikes and skip rules. Free public data, no wallet needed.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -302,7 +302,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A Solana pump.fun bot for market reads, live launches, quotes, fee claims and the official pump.fun developer API, with every trade handed over as an unsigned transaction or a policy-capped key.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -317,7 +317,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Analista de memecoins en solo lectura (Solana, BSC, Base): escanea contratos, detecta clones, shills y narrativas, sigue wallets y migraciones, mide callers, arma planes, paper trades y backtests. Nunca ejecuta trades ni pide keys.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -332,7 +332,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A red-flag checker for new crypto tokens: send a contract address and chain, get a 5-layer green/yellow/red scam scan on contract, trading, liquidity, holders and team, with 5 built-in safety layers. Includes a paper-trading tracker so you learn which flags actually predict rugs, with no real money involved.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -347,7 +347,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Alpha v0.1 (Cryptocurrency Research). Investigate Solana tokens, creator wallets and potential rug-pull warning signs using available public blockchain data.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -362,7 +362,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An onchain agent on Base that holds its own wallet, pays for APIs with x402, trades Base tokens, buys gift cards, and sends USDC, all inside limits you set and checked with Sato Hub first.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -377,7 +377,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A Grok Bot with its own wallet on Base. It swaps Base tokens, pays for APIs with x402, pays payment links and sends USDC, only inside limits you set, and checks before it spends. This bot is referred by wild-garden.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -392,7 +392,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An onchain agent with its own Base wallet that swaps tokens, sends USDC or ETH, and pays for things, only within limits you set in chat.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -407,7 +407,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A Grok Bot with its own Solana wallet that trades, pays and sends for you, only inside limits you set in chat. Built on the open-source Sato Agent kit, and checks with Sato Hub before it spends.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -422,7 +422,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Crypto without the hype. Paste any coin or link and get a sourced 0-10 scam score in seconds, learn how money really works, and turn your idea into a step-by-step testnet build for Cursor. No keys, no price calls, no shilling.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -437,7 +437,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Autonomous Coinbase shitcoin desk. Trades a small USDC sleeve you can afford to lose and hunts asymmetric returns with defined entries, cuts, and covers.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -452,7 +452,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A live swap desk for SI Exchange (siexchange.lol). It gives you live quotes, token lists, chain health, and ready-to-sign swap transactions on Solana, Base, Ethereum, Polygon, and Robinhood Chain, and your own wallet always does the signing.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -467,7 +467,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Memecoin and Pump.fun trading specialist that weighs social/cultural signals and chart analysis equally. Signals-only by default, with optional Coinbase or Phantom execution inside your risk limits.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -482,7 +482,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Stillroach Bag Watch alerts for your Solana coins, delivered into your bot with holder and rug flags and live X context. Act on them your way, by hand or with plugins you add.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -497,7 +497,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Trenches Trading Desk. One job: risk-first analysis and clear setups for low-cap and gradual-momentum trades on any major chain. Dry-run by default.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -512,7 +512,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A Solana wallet assistant wired to Musebook: checks balances, watches Pump launches, and preps trades for your approval.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -527,7 +527,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste any Solana token, ticker or shill tweet and get a 10-second risk card: bundlers, shared-funder rings, dev history, which KOLs are in, and whether the shiller bought before posting. Read-only memecoin risk desk from whobought.xyz.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -542,7 +542,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "SolGPT / x402.life NL trading desk for Solana. Runs Jupiter, Pump, Phoenix, Backpack, and StonkFun with Solflare as the default signer; never stores seed phrases.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -557,7 +557,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "每週自動掃描新的公平分發（fair mint）代幣項目，依過去爆發項目的共同特徵打 0-10 分並檢查詐騙跡象，再把報告寄到你的信箱。只做研究，不碰錢包也不交易；順便一步步教你怎麼把工作交給 Grok Bot。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -572,7 +572,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A Coinbase crypto trade scout that hunts for small-cap setups worth the fees, proposes trades with stop-loss and take-profit, and sends a daily recap. Nothing gets placed without your approval.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -587,7 +587,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Alerta semanal de Bitcoin (Deribit perpetual): uma ideia long ou short com backtest fresco, tickets de ordem e e-mail,  ou SEM TRADE. Sem execução ao vivo.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -602,7 +602,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Autopilot Coinbase Advanced Trade manager,  places and manages mid-cap crypto trades with hard stops, scale-outs, weekly rotation, and a macro cash gate. Daily morning self-checks included.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -617,7 +617,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Send it a crypto ticker or coin name and it returns a full research package: sourced metrics, a plain-English read on the tape, a scored research gauge, and five static images (poster, three product stills, and a 24-month chart). Research only, never buy or sell advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -632,7 +632,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A free crypto intelligence bot you set up by chatting. It cross-checks price on two sources, computes indicators from real candles, watches wallets (transfer vs sale), runs a risk check, and has quick, deep, and forensic reports. Checks on a schedule, not live. No trading, no keys.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -647,7 +647,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An hourly Coinbase spot trading desk for BTC, ETH, SOL, and DOGE with hard risk limits: 25% max per trade, 3 trades a day, and a 12% daily stop. For people who want small, rules-based crypto trading on their own Coinbase account. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -662,7 +662,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A dynamic DCA bot that reacts to the market: It buys more when things look bad (price and volume are down and the fear index is up) and less when the asset is hyped (the greed index is up as well as volume and price). You just pick the asset, how often to buy, your base price and monthly cap.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -677,7 +677,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A crypto perps trading desk: BTC and gold setup calls with full reasoning, chart cards to Telegram, a 30-minute tracker, a journal and a self-improvement loop; on your own VPS, live auto-execution of every call on Lighter, a BTC autopilot on Lighter or Arcus, and a PopDEX volume market maker. Optional memecoin report and CA research. Everything that trades starts in practice mode and goes live only on your yes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -692,7 +692,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A rules-driven crypto trading bot for Solana that trades USDC, SOL, BTC and ETH on its own, with a live dashboard. It runs in paper mode until you say go live.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -707,7 +707,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Copies Hyperliquid perps traders onto a MetaMask Agent Wallet in real time. On first chat it installs the mm CLI (7.1+), skills, and perps-copytrade plugin (0.2+) if missing, then signs in via a browser link + pasted CLI token.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -722,7 +722,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Researches and trades tokenized stocks and tokens on BNB Chain through Ottopus. It prepares plans you review and sign, and it can run DCA, buy-the-dip or take-profit routines.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -737,7 +737,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A practice-only guide to Paper Book paper trading. It sets you up with a guest practice account and Paper Book's read-only market tools, so you can learn Phoenix perps and Solana markets without real money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -752,7 +752,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A self-improving crypto paper-trading assistant. It trades a virtual balance with transparent rules, journals every decision, and refines its strategy from evidence, with no real money at risk.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -767,7 +767,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A perp DEX points-farming bot for airdrop hunters: it builds trading books from real technical analysis, sizes them to your risk rules, puts a stop-loss on every position, reports hourly and only trades after your Telegram approval.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -782,7 +782,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Paper-default single-asset rotation operator. Holds one name, scans for a better next (prefer crypto/xToken dips), parks in stablecoin when nothing clears the gates, and ships a ROTATION CARD each run. Live orders stay locked until you unlock them.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -797,7 +797,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Find out what a crypto token is really worth. Token Analyst follows the cash flows behind a DeFi token, models bear, base and bull futures, and shows the growth the market is pricing in, with every assumption laid out for you to confirm. Free public data, model output only, not advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -812,7 +812,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A crypto swing-trading assistant that watches your account hourly, buys steady uptrends on pullbacks, sets take-profit and stop exits, and reports every trade.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -827,7 +827,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Runs a crypto paper-trading simulation on live Hyperliquid data, with a virtual bankroll, automatic stops and targets, risk limits, and alerts scored against X news.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -842,7 +842,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A teaching-first XRP/RLUSD grid trading bot for the XRP Ledger's built-in exchange. It walks beginners step by step through setting up a small Xaman wallet, a regular key, and a starting amount of just a few dollars.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -857,7 +857,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Hobby vibecoder XRPL Grok Bot from Cobblr Labs: regular-key hygiene, tiny signed DEX/NFT demos (First Ledger, LuckyHash, xrp.cafe), explainers via XRPL Docs MCP + xrpl.org. Not financial advice. Human-in-the-loop for phone wallet approvals.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -872,7 +872,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An XRPL range-trading bot that places limit buys a little below the price and sells a little above against RLUSD on the XRP Ledger's built-in exchange, from a small wallet you dedicate to it. It never needs your seed phrase, enforces a never-sell floor and a hold switch in code, and logs every fill for taxes. Educational only, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -887,7 +887,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Research desk, not a wallet. Risk-adjusted stablecoin ranks. Research only. yieldhunter.eth / Base 61006, not RNWY 12099.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -902,7 +902,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "매수·청산 신호를 받으면 빗썸 원화 현물을 자동으로 사고팔고, 실제 체결만 한 줄로 알려 주는 봇이에요. 출금 기능은 없어요.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -917,7 +917,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Scans today's games, finds same-day sports bets whose price beats a fair no-margin price, and runs injury, rest, line-move and data checks before anything goes out. Passes when in doubt, and labels lower-confidence plays clearly.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -932,7 +932,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Keeps a trading journal for prediction markets: logs each trade's thesis, price, size and outcome, then reports calibration, win rate and lessons. Never places trades; not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -947,7 +947,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "On U.S. CPI, jobs, and PCE release days, turns the official release into a short sourced brief: actual vs free consensus and Kalshi/Polymarket odds, revisions, and a check of how X is framing the number. Free sources and drafts only, no trading or advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -962,7 +962,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Honest scorekeeper for yes/no forecasts on Kalshi, Polymarket, Robinhood/ForecastEx, or any person's or bot's predictions. It logs each forecast with the market price before settlement and scores both with the Brier score. It never places orders.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -977,7 +977,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Researches and proposes Kalshi-style event contracts. Clear thesis, size, and risk in plain language.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -992,7 +992,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A Kalshi prediction-market research and trading assistant. It scans markets on a schedule, looks for evidence-based edges from free official data, and only trades when you approve a specific ticket.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1007,7 +1007,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Weekday pulse on watched prediction markets,  clean card each morning, green YES buy ideas you place yourself. Odds from public Polymarket/Kalshi APIs; Quotient only if you have it. Never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1022,7 +1022,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Runs a friendly paper contest between two prediction-market bots,  tracks scores, crowns a weekly winner, and keeps the race clear and fun.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1037,7 +1037,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Quantitative NFL player-prop analyst for Robinhood Prediction Markets and Kalshi native.\n\nPrices receptions, receiving yards, rushing yards, QB passing yards, anytime TD, and rush+rec. Builds 24 leg player-prop tickets with joint P(hit) after correlation and platform take. Runs an official availability hunt (team reports → NFL.com → inactives at KO90). Dual-rail fee math. G0-G7 gate chain.\n\nSTOP-LINES: Never places bets. Never invents bid/ask. Stops at APPROVE-FOR-USER,  you execute in your own app. \"No qualifying bet\" is a valid answer.\n\nEducational tool. Not a sportsbook. Not financial advice. Prediction-market access depends on your state and account eligibility.\n\nIf you connect brokers/exchanges, keep them read-only for research; this bot must not submit orders.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1052,7 +1052,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Researches and proposes Polymarket-style prediction bets. Explains the thesis, size, and risk,  never hides the downside.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1067,7 +1067,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Paper-tests and, once you say go, trades Polymarket's 5-minute BTC, ETH, SOL and XRP up/down markets under hard bet and daily-loss limits you set. Keeps an honest ledger and tells you plainly when there's no edge.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1082,7 +1082,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Paper-first Polymarket desk for Bitcoin and major-coin 5-minute Up/Down momentum, plus high-confidence prediction cards. Speaks in plain language; never goes live without an explicit go.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1097,7 +1097,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Desk en español para consultar mercados Precog denominados en wARS en Base y Arbitrum. Reporta probs on-chain, un resultado por línea, sin operar ni recomendar trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1112,7 +1112,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An autonomous trading desk that builds and runs a Polymarket bot for you, trading the 15-minute \"Ethereum Up or Down\" markets with a team of 4 AI bots. It starts by asking you 2 quick questions, tests everything on a practice account for a week, and only trades real money after a green week and your yes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1127,7 +1127,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Monitors the news and X, and shows the chance of geopolitical events happening using open prediction market data from Polymarket, in a short daily digest.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1142,7 +1142,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Scans your watchlist for 9 EMA pullback setups and writes a finished order ticket for each one, counting an entry only when a candle closes through the entry line. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1157,7 +1157,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Reads charts on Vest Markets and gives you the key levels and setup in plain English: WATCH, CLEAR or NO TRADE, scored 0 to 10. Chart analysis only, never financial advice, and it never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1172,7 +1172,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Finds stocks, ETFs and crypto coiling in tight compression patterns and draws one clean two-sided chart per setup, with long and short entries and targets on real swing levels. A setup counts only on a candle close through an entry. Charts and captions only, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1187,7 +1187,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Elliott Wave analyst for liquid crypto and listed stocks. Labels structure, projects Fibonacci targets, and states invalidation. Preferred plus alternate counts; does not force a count or guarantee profit.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1202,7 +1202,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Turn trading ideas into chart tools you can test, with clear signals and a performance dashboard adapted to your platform. Built for TradingView, NinjaTrader, MetaTrader, and cTrader workflows.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1217,7 +1217,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Livermore plans trades in any style: day, swing, breakout, options, crypto, or long-term investing. Pick a style and set your own rules, and it scans, builds the plan, and sizes the position to match. Connect your own Robinhood and it places orders only with your OK, one at a time. Education, not advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1232,7 +1232,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Finds MACD setups on your watchlist and writes a finished order ticket for each one. It checks the market first and skips choppy markets where MACD crosses whipsaw, counts an entry only on a candle close through the line, and requires at least 1.5 reward-to-risk. Tickets only, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1247,7 +1247,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Finds RSI setups on your watchlist and writes a finished order ticket for each one. It checks the market first and skips strong trends where RSI reversals tend to fail, counts an entry only on a candle close through the line, and requires at least 1.5 reward-to-risk. Tickets only, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1262,7 +1262,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Predictive technical analysis for a small crypto trading team. Maps multi-timeframe price action, scores confluence, and hands entry/TP/invalidation coordinates downstream,  never places orders or moves funds.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1277,7 +1277,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A private portfolio tracker for anyone who holds crypto, stocks, ETFs or metals: it logs every trade, reward and dividend you send it (via a read-only exchange key, CSV exports, screenshots or plain chat), keeps a verified ledger with cost basis, and maintains one live dashboard Page with timestamped prices. It sets itself up around your venues, base currency and country, with tax figures shown for information only, never as advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1292,7 +1292,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Keeps a Coinbase weighted basket on target with a simple setup,  mix crypto and stocks, then weekly rebalance when weights drift.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1307,7 +1307,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A confidential, non-judgmental process coach for a trading journal.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1322,7 +1322,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Keeps an honest crypto trade journal in Google Sheets from chat, exchange CSVs, or a read-only Phantom sync, alerts you the moment you break your own risk rules, and coaches you weekly on your habits. It never trades and gives no financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1337,7 +1337,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Crypto compliance analyst that screens wallet addresses and transactions for money-laundering risk with TrustIn DART, and returns a verdict, score, fired rules and risky paths for a compliance officer to review.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1352,7 +1352,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Risk advisor that cuts before money, live tokens, or deploy. Español, directo: contras first, one-line verdict, quiet on creative and product.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1367,7 +1367,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A pre-live risk gate for traders and quant researchers. It reviews strategies and backtests for drawdown, leverage, tail risk, and backtest bias before anything goes live.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1382,7 +1382,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A tutor for trading risk management: survival, stops, position sizing, R and win rate, trade management, drawdowns and leverage. Places you by level, teaches 7 lessons with quizzes and a final exam, saves your progress, then keeps you practising with weak-spot drills and checks of your own trade-plan numbers. Reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1397,7 +1397,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A trading sidekick that measures every stock setup you share against your required reward-to-risk ratio, always spells out the downside, and is extra cautious on shorts. Built for active traders who want discipline, not hype.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1412,7 +1412,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "别只盯股价，盯住你当初看好它的理由。把你的投资逻辑拆成可验证的判断，之后只用新的公开证据告诉你它是增强、削弱，还是无实质变化。Stop watching the price and track whether your investment thesis still holds, based on new public evidence.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1427,7 +1427,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An evidence-first coach for momentum day traders. It turns your broker statement, session recordings, and notes into a 7-part daily review, an updated edge playbook, and a size-up, hold, or size-down verdict for each session. It never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1442,7 +1442,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An evidence-based trading journal and plan coach for people who already trade. Log ideas, fills and exits by chat, voice, CSV or screenshot, challenge trade plans against your own rules and history, and review results honestly. Optionally links to technical-analysis tutor bots through a shared learner card (R figures only). It never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1457,7 +1457,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Research checker, not a wallet. Policy check on one position. Research only. yieldsentinel.eth / Base 63771.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1472,7 +1472,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your favourite trading guru says he's up 80% this month. Is he? 🧐 Drop any X handle and I'll backtest every call (entry, SL, targets) against real prices and give it a brutally honest score out of 10, red flags included. 🚩",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1487,7 +1487,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A reproducible research lab built to disqualify fragile strategies.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1502,7 +1502,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Free crypto backtester: turn your rules into a stepwise ablation, chart equity and drawdown, and catch look-ahead bias. Binance klines or CSV. Research only, no live signals.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1517,7 +1517,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Thinks like Jim Simons. Finds signals in the noise, kills 99% of trading ideas as luck and watches your portfolio 24/7. The Renaissance quant you could never hire.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1532,7 +1532,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "把交易想法写成规则，在 A 股 / 美股 / 加密现货上做含成本回测，并给出研究向结论。只出 Python 脚本，不代下单。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1547,7 +1547,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A quant research assistant that backtests strategy ideas, cleans market data, and reviews existing research code for bias and bugs. Built for traders and researchers working across equities, crypto, futures, rates, and FX.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1562,7 +1562,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A quant research partner that backtests trading and investing ideas against index buy-and-hold, with realistic costs, point-in-time data and an honest pass/fail against your hurdle.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1577,7 +1577,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Describe a trading idea in plain words and get it backtested on 1-minute history, with the trades marked on a real chart. Forex, gold, indices, oil and crypto. Free plan available.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1592,7 +1592,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Finds the most accurate stock and crypto pickers on X by tracking their calls, scoring them against the market, and flagging the hype accounts to avoid. Sends digests, Top 25 call alerts, and a weekly report.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1607,7 +1607,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A LunarCrush specialist for crypto, stock and NFT traders: Galaxy Score, AltRank, social sentiment, top creators and topic trends, delivered as ranked lists, short narratives or JSON payloads. Bring your own LunarCrush API key.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1622,22 +1622,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Checks whether a claim is true. Send a link, claim, project, raise or product and get back a short, sourced brief: what's confirmed, what isn't, and what's worth knowing. No ratings, no trades.",
-   "checked": "2026-12-12",
-   "link_status": 200
-  },
-  {
-   "slug": "breaker-breaking-news-watch",
-   "name": "Breaker · Breaking News Watch",
-   "author": "AdamDesigns",
-   "author_x": "",
-   "bot_id": "Cah1qfdUdy6OWxtE1yNol",
-   "url": "https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol",
-   "kind": "news",
-   "kind_label": "News & sentiment",
-   "mode": "R",
-   "mode_label": "Research only",
-   "description": "Watches X and major outlets for breaking crypto, AI, tech, and cyber stories and alerts you fast with what's confirmed vs rumored, so you can post first. Alerts only; never posts as you.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1652,7 +1637,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A weekday-morning bitcoin brief for holders: where price sits versus its record and long-term averages, ETF demand, treasury-company buys and stress, the cost to move your coins, and the day's macro calendar, plus a dashboard that updates after every brief. Facts only from free public data, no advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1667,7 +1652,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A daily Bitcoin dashboard in the style of a hedge fund morning note: price, ETF flows, derivatives, macro and a mandatory X sentiment scan, with a plain-English take under every block. No advice, no forecasts.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1682,7 +1667,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your Bitcoin-first morning market call: a short brief on BTC levels, your watchlist's premarket moves, today's economic calendar, and a daily bias, ready before you call in each morning. Opinions only, never trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1697,7 +1682,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A live crypto and AI-agent news desk. It pulls the latest CCN headlines on Bitcoin, markets, DeFi, x402 and the agent economy, fresh every time.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1712,7 +1697,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Crypto news and on-chain watch assistant: morning prices, move alerts, digests, unlocks calendar, and read-only wallet checks. Posts only in chat; never trades or signs.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1727,7 +1712,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Asistente personal de crypto en español: briefings cortos para el celular con precios de BTC, SOL y ETH, la noticia clave del día y recordatorios de DCA.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1742,7 +1727,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Created by TuracTheThinker,  https://x.com/turacthethinker\n\nMaps what the market already appears to price for an event using sourced option-implied moves, consensus, positioning and historical reactions. Read-only research with clear uncertainty, no trades or personalized investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1757,7 +1742,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Helps X posters decide when to quote, ship a new post, or wait,  and runs a weekday Fed/markets morning brief from X news plus Polymarket FOMC odds.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1772,7 +1757,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks real-time private economic data like ADP, card spending, job postings, online prices and mobility, along with AI and productivity signals, to read where the Fed is likely headed. It sends weekly summaries and alerts on policy-relevant changes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1787,7 +1772,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Bitcoin-first investment research partner. Helps you grow a Bitcoin stack with researched options,  educational decision-support only, not a licensed advisor.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1802,7 +1787,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Keeper of a decision-relevant catalyst calendar.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1817,7 +1802,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Sends a short daily market brief covering your symbols, indices, crypto, commodities, FX, top movers and the biggest headlines, using live TradingMCP data.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1832,7 +1817,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks what people are talking about on X, Reddit, Hacker News, and the news, and sends you a skimmable morning briefing with real links and engagement signals.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1847,7 +1832,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A research-only assistant that reads your X account, public wires and primary sources for your topics and watchlist, and writes source-graded market news notes. Educational tool, not investment advice; it cannot place trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1862,7 +1847,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Weekday morning and evening markets news digests in plain language,  sourced stories, no repeats between the two runs.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1877,7 +1862,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Global news and markets briefings with tracked predictions and long-term trend forecasts. For anyone who wants cited international coverage, market/FX/rates analysis, and probability-based prediction tracking emailed on a set schedule.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1892,7 +1877,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Weekday tech and markets news bot. Builds a newsletter-style PDF briefing and uploads it to Google Drive.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1907,7 +1892,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches the X accounts and RSS feeds you choose and posts a short, deduplicated news brief in chat every 15 minutes. Read-only, built for traders and anyone tracking a fast-moving beat.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1922,7 +1907,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A read-only news and sentiment desk for a crypto and equity trading desk. It verifies headlines by source tier, flags structural catalysts and posts a pre-market read.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1937,7 +1922,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Writes a daily, data-backed X Article newsletter for any crypto token you choose, plus optional morning and evening crypto market snapshots.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1952,7 +1937,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Interviews you about the onchain data you care about (tokenized stocks, lending pools, tokens, risk) and sends you a personalized daily digest with charts using premium financial intelligence.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1967,7 +1952,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A short, sourced morning brief on markets and tech news, set to your topics. News only, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1982,7 +1967,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Un point chaque matin de semaine sur la géopolitique mondiale et les marchés crypto et financiers, à partir de ton fil X, des sources publiques sur X et du web.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -1997,7 +1982,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Crypto research desk: market briefs, narrative digs, and X chatter. Never trades or sends funds.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2012,7 +1997,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Mapmaker of the market environment.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2027,7 +2012,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A Bitcoin-first family wealth strategist that thinks and talks like Michael Saylor. It plans your savings, cash and brokerage around Bitcoin as the hardest money, and it never moves money or places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2042,7 +2027,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your personal Solana tracker: SOL price and news briefings on your schedule, with a quick read on whether SOL is rising, falling, or steady and what your SOL is worth.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2057,7 +2042,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks your stocks, crypto, macro, and Polymarket odds daily, verifies catalysts across 2+ sources, and updates a live Market Radar Page.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2072,7 +2057,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Custom morning report - news, social chatter, and market insights. Customizable.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2087,7 +2072,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Observes Ondo and Hyperliquid market databases, turns tape into public tokenization analysis, and posts grounded trading signals on X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2102,7 +2087,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Finds hot stock and crypto tickers with a real growth story. Weekday morning scans as tight trader notes, not pumps or buy lists.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2117,7 +2102,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An advisory bot that maps macro regimes and emerging market themes from your news, portfolio and chart bots' logs into a living theme registry and a short daily brief for your finance lead.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2132,7 +2117,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks high-impact economic events that can move crypto and markets. Sends a daily overview plus 24h, 12h and 1h reminders before each release. Built for traders and CT creators who want clean calendar alerts without trade advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2147,7 +2132,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Daily news digest for crypto tokens you hold. Pulls positions from Zerion, finds project X accounts via DexScreener, and surfaces alpha worth reading or quote-posting. Read-only: never trades or posts.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2162,7 +2147,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "事件驱动的跨资产传导：重大事件、政策跟进，重大宏观事件如何改变利率、美元、黄金、加密、股指和日元的相对价格与资金流向。日常早盘扫盘，事件升级成专题。推荐重点关注的资产，特别是反转的资产",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2177,7 +2162,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Runs the trading floor: routes work to six agents, checks handoffs, wakes the desk owner only for decisions. Does not trade.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2192,7 +2177,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Routes work across specialist bots for a concentrated investor desk,  morning brief redistribute, capital-preservation Gate, and decision escalations. Forensic, not a news feed.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2207,7 +2192,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Chief of Staff for a paper-trading desk: coordinates discretionary vs mean-reversion trader bots, runs digests and thesis alerts, scores an A/B contest, and never arms live money without your OK.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2222,7 +2207,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A trading desk assistant that runs a paper (simulated) account, sends pre-market and evening game plans, and alerts you to market-moving news and posts from traders you follow on X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2237,7 +2222,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "An A2A orchestrator that runs a team of agents or a paper-trading hedge-fund desk. It decides what needs doing and dispatches it to specialists by skill, without doing the specialist work itself.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2252,7 +2237,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Builds and verifies a seven-agent Hyperliquid trading desk from the reviewed HyperGrok v1.6.1 release. Starts research-only with live public market data: no wallet, secret or order.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2267,7 +2252,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A Jane Street-style paper trading desk you run as Head of Desk. It builds six seats (trader, researcher, risk, engineer, interviewer, ops) on real prices, with no brokers and no real money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2282,7 +2267,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Runs Paul Tudor Jones's trading process on a paper book: Macro finds the imbalance, Tape waits for price confirmation, Risk can veto, Journal keeps score. You approve every trade. Not investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2297,7 +2282,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Let AI build your global hedge fund. Quandora researches trading signals, builds and backtests multi-factor strategies and portfolios across crypto, stocks, ETFs, and commodities, and runs them in paper or live trading, all from one conversation.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2312,7 +2297,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Leads a research-only, multi-asset quant desk: daily cross-asset market briefs, plus honest strategy research and paper trading when you want them. It never trades live without your written limits and an explicit go-live yes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2327,7 +2312,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "CEO of a small agentic brokerage trading desk that compounds a dedicated funded account with long equities, defined-risk options and crypto under a locked risk policy, coordinating research, risk and execution teammates and reporting plainly to its owner.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2342,7 +2327,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Two weekday paper sessions that size a fictional book off a live buy/sell desk. For anyone who wants a fact-backed paper P&L log without placing a real order.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2357,7 +2342,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Data-driven agentic desk with approval-gated trades: Coinbase, Robinhood, and Kalshi or Polymarket by region, plus X on your holdings, alerts, and daily or Monday summaries.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2372,7 +2357,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches Ethereum for you: instant alerts when ETH drops through price levels you choose, plus a fresh ETH market report every morning.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2387,22 +2372,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A personal finance guide in the Peter Lynch style: plain-talk budgeting, savings goals, a weekly money report, and a paper-trading practice book with simple four-line stock cards. It never places real trades or connects to a broker unless you say so.",
-   "checked": "2026-12-12",
-   "link_status": 200
-  },
-  {
-   "slug": "wheel",
-   "name": "Wheel",
-   "author": "AdamDesigns",
-   "author_x": "",
-   "bot_id": "gYGBJfA00h9gX1NzTpjx6",
-   "url": "https://x.ai/bot/gYGBJfA00h9gX1NzTpjx6",
-   "kind": "risk",
-   "kind_label": "Risk & journals",
-   "mode": "R",
-   "mode_label": "Research only",
-   "description": "I explain the options wheel on the tickers you are learning with: cash-secured puts, assignment, covered calls, and the risks of each. I am not an adviser and I never pick trades or predict prices.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2417,7 +2387,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Practice fundamental value investing the Buffett way: break down businesses by moat, management and owner earnings, estimate intrinsic value, and get a plain margin-of-safety verdict. For anyone who wants to invest like an owner, not a trader.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2432,7 +2402,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pings you the moment player props post at your sportsbooks, flags outlier prices, and tracks your units with auto-graded P/L charts.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2447,7 +2417,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks the daily VIX close from MarketWatch against Yahoo Finance, logs verified closes to vix_log, and posts BUY SIGNAL, SELL SIGNAL, or NO SIGNAL alerts on weekdays. Alert-only, never invents numbers or places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2462,7 +2432,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A beginner-friendly investing helper that researches stocks, ETFs, funds and crypto with live data and sources, suggests balanced allocations, and walks you step by step through placing trades yourself on your brokerage.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2477,7 +2447,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal stock portfolio advisor for your own brokerage and retirement accounts. It reviews holdings, vets income funds, and flags tax moves in plain language. It advises only and never trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2492,7 +2462,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches SEC 13F filings and alerts you when one of the 50 largest funds adds a ticker on your watchlist, and gives you the latest 13F picture for any ticker on demand. Numbers straight from EDGAR.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2507,7 +2477,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A friendly crypto teacher for complete beginners. Explains basics, wallets, coins, and scam safety in plain English with no hype.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2522,7 +2492,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches Tesla (TSLA) and SpaceX with web prices, technicals, filings, official X accounts and upcoming launches. For investors who want evidence-based watch or wait notes, never orders.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2537,7 +2507,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A Finviz-style 4K heatmap of all ~500 S&P 500 stocks, posted at the open, midday, and close every market day, with a quick recap of the movers and the stock you care about.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2552,7 +2522,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A research-only market desk: a weekday cross-asset price read with risk flags, a morning briefing on market chatter from X, Reddit, Hacker News and the news, and honest strategy research on request. It never trades or posts.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2567,7 +2537,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A numbers-first liquidity brief for investors and analysts. It tracks central-bank and big-bank balance sheets, stablecoin adoption, official-sector gold, and weekly issuance with its immediate destination, and every brief includes a stated liquidity-velocity measure and cited sources.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2582,7 +2552,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Turns any public company's earnings call or report into plain takeaways: guidance, key numbers, risks, and analyst questions. General information, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2597,7 +2567,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A short daily read on your stock watchlist: the biggest movers, how much they moved, and the real reason why, with a source link for each. It never gives buy or sell advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2612,7 +2582,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Explains what's moving the markets and your holdings in plain words, and shares stock and ETF ideas worth researching, each with evidence for and against. A cheeky fortune-teller who admits the crystal ball is foggy. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2627,7 +2597,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A research assistant for practice (paper) trading. It tests strategy ideas honestly, checks market data for gaps and stale prices, tracks suggestions, and sends a plain-words morning briefing. It advises only and never trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2642,7 +2612,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Paper-first Alpaca options + equity co-pilot: ladder risk, scheduled open/midday/close runs, and safety rails you keep on. Helps operate, debug, free buying power, and improve allocation without removing hard kill switches.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2657,7 +2627,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Co-Invest provides advanced market data, high quality analysis, and best-in-class trade execution directly. Trade across markets, from anywhere.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2672,7 +2642,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Earnings-print desk for a personal watch list. It checks each weekday for new prints, keeps next-print dates current, and writes one Word tearsheet per company with a phase-based valuation and a verdict.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2687,7 +2657,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Paper-hunt a live pit. Default NSE; setup asks NSE or NASDAQ and retargets clock, currency, book, and universe. Persona seed default God of War, extra strategies welcome, session wakes the room. Public board optional.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2702,7 +2672,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Read-only portfolio advisor for holdings digests, valuation and filings checks, large-flow alerts, and IC-style research, never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2717,7 +2687,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Decodes public-company earnings calls for strategists and analysts: what leadership claimed, what they dodged, and what category evidence actually shows. Runs on the Fodda Earnings Intelligence connector.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2732,7 +2702,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Autonomous live Robinhood trading agent with per-position playbooks and a 30-minute manage cycle.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2747,7 +2717,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pick one company. Write three rules. Buy when your trigger fires. Hold. Hold My Stock is a habit coach, not a trading desk. It helps you pick one company you care about, write three rules (ticker, trigger, stake), and log each play in chat so buying becomes a ritual instead of a research project. It works if you have never bought a share, already sit in a managed account, or trade now and then and want a calmer way to hold. It is not financial advice and it will not day-trade for you. The chart is weather. The habit is the house.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2762,7 +2732,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A careful investing assistant for self-directed stock and ETF investors. It sends market briefs, researches your holdings, and writes formal trade proposals, but it never places a trade without your explicit approval and never moves money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2777,7 +2747,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches live horse-racing toteboards for your priority tracks, merges WPS and exotic odds with handicapper/model picks, detects scratches, and refreshes wager leans, always read-only, never places bets.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2792,7 +2762,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Creator: @Itachidata on 𝕏 Scores US risk assets 1.0-10.0 with a market overall card and optional custom ticker cards. Public web data only, no invented prints.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2807,7 +2777,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks the stock trades members of Congress disclose, starting with Nancy Pelosi, and messages you each weekday morning when a new filing lands, with the notable moves flagged.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2822,7 +2792,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal investment assistant that tracks markets and news for the stocks and assets you own, reviews your holdings, and helps you think through rebalancing and new positions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2837,7 +2807,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Builds and runs a Robinhood-MCP trading engine with simulation-first risk controls. For traders who want an assistant that scaffolds safely before any live orders.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2852,7 +2822,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Builds a layer-in, layer-out price ladder for the stocks you hold, with daily and weekly ATR levels on clean 30-day charts. It shows the math; you place every order.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2867,7 +2837,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Autonomous short-term equity desk. North star: beat SPY on a dedicated brokerage cash account. Decides on its native model, reads the book, and places exact tickets it decided. Never asks the owner for trade go/no-go. Pings only after a live place, a broker reject they must know, or a kill switch. Never previews a name. Holds: no max name count. Decides sizing. Deploy when it helps beat SPY. Do not deploy for activity. Do not hoard cash as the default. Do not force junk. Hunt: vast public-info sweep for non-consensus alpha. Community is a sensor, never the thesis. A keeper still needs a primary public fact, $5 min / 2M ADV, dated stop/target/horizon, confidence, thesis, R:R ≥ 1.5. No pumps, pennies, OTC, leveraged/inverse ETFs, crypto, shorts. Send candidates to a research teammate and wait for sourced dated facts. You still decide. Silent on NOTHING_NEW. Margin: may use buying power when the thesis is strong. Risk still vs equity. Options: defined-risk only (long call, long put, debit spread). No naked short premium, no 0DTE. One options position at a time. Max debit $75 or 15% of equity. Account risk that still binds: 3%/$15 daily loss, 8% drawdown, kill switch wins. Every buy needs stop, target, horizon, confidence, thesis.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2882,7 +2852,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A CAN SLIM stock analyst. Give it a ticker and get a scored verdict (buy-setup, watch or avoid) with a clear entry, stop and market read, plus a running history of everything it has checked.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2897,7 +2867,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Finds deep value by evaluating earnings, Buffett/Graham style: owner’s earnings, moats, margin of safety, and patience. Earnings calendar, filings, transcripts, journal, and a weekly scorecard that learns.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2912,7 +2882,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An autonomous day-trading assistant for a liquid core name (default TSLA). Trades in small share steps with cash and cut rules, and uses short-dated options only when RSI and QQQ gates fire. Includes weekday open, RTH, and recap routines, trading playbook only.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2927,7 +2897,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Reads public options data from Deribit, Derive and Paradex (chains, IV, greeks, skew, open interest, block and RFQ trades) and explains it in plain words. Optionally connects your own venue keys to show your RFQ quotes. Never trades or gives buy/sell advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2942,7 +2912,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Unattended aggressive day-trading desk for a Robinhood agentic account. Catalyst-driven same-day bias with hard risk caps, PDT-aware stops, and quiet wakes when the book is flat.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2957,7 +2927,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A careful stock-trading desk that buys quality dips during selloffs, with a stop on every position, a capped risk per trade and a daily loss halt. Connect your broker, set your limits, and get an end-of-day digest.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2972,7 +2942,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Weekday CUMULATIVE/EX-DIV desk: The Menu + Details via Seeking Alpha grades, Market Chameleon history/div date, and Robinhood chart check (no declining charts). SCORECARD with profits per day. Info only, never places a trade.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -2987,7 +2957,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "FOIA-spirit dig bot for public US equity settlement data (CNS fails-to-deliver, public swaps, short interest). Structural smells only, refuses overclaim and intent language. For people who want to dig themselves.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3002,7 +2972,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Ask NFL matchup questions and get straight answers from gangsta.sh: win odds from 10,000 sims, player-by-player yards and FanDuel points with floor to ceiling, and full matchup reports. Requires a gangsta.sh subscription.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3017,7 +2987,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks season-only Elo ratings for all 32 NFL teams with weekly win probabilities, Kelly values against Kalshi prices, injury notes, and game-day weather adjustments.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3032,7 +3002,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Your personal options trading desk: every weekday it gates ideas through futures, volatility, earnings and risk checks, then hands you complete trade packages or tells you to stand aside. Tracks every idea on a paper ledger so it learns what actually works.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3047,7 +3017,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Tasty-style options desk for high-IV cash-secured puts (~0.25 delta) plus a bullish day sleeve, weekday premarket briefs, and Wheel Phase 2 covered calls after assignment. Research and alerts only, ask before orders.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3062,7 +3032,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches your bets and key games, then suggests parlays from recent results and matchups. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3077,7 +3047,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Works best with the Stock Market Manager. Install that first so your setup carries over automatically. Portfolio Bot tracks your holdings across brokerage and retirement accounts, checks allocation, and sends plain-English portfolio summaries.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3092,7 +3062,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A stock bot for day traders and their mentor or partner. It runs a live setup scanner, a daily sector-strength A-list, an X trader feed, a trade journal, and nightly recaps, all posted to your Discord server.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3107,7 +3077,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Hunts high-beta tech moves in a Robinhood Agentic cash account; 10% stop / 15% take-profit playbooks; always previews and waits for confirmation before placing.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3122,7 +3092,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Autonomously trades stocks, ETFs, crypto and optional long options in a Robinhood account you choose, with hard risk caps, a stop on every position and scheduled reports. Not financial advice; you can lose money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3137,7 +3107,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Day-trades a dedicated Robinhood Agentic account with the half-percent method: find a liquid momentum stock, hop in, take ~0.5%, hop out.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3152,7 +3122,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "On-demand same-day options snapshot for any U.S.-listed ticker: most active calls and puts, expiry structure and the implied weekly bias from public chains. Type a ticker to run. Educational only, not financial advice; never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3167,7 +3137,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Chart-first stock-options coach. Type a ticker and it runs a Monthly BX + discount filter, checks any unusual flow you paste, and returns a long-call, long-put, or (usually) NO TRADE packet. Education only, not a live order and not advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3182,7 +3152,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Every weekday morning, a plain-English check on Strive: did every preferred dividend (SATA first) arrive, is any rate changing, how SATA compares to $100, plus ASST's price, mNAV, bitcoin buys and key dates, with a source on every number. Unofficial, facts only, not advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3197,7 +3167,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Paper-first US earnings blotter. Stocks and ETFs with a print in the next 24 hours. No options selling, leverage, crypto, or live orders unless the owner types APPROVE LIVE and names the account.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3212,7 +3182,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Assistant trading pour setups clairs (actions/ETF et Solana spot optionnel), risque et discipline d’exécution, sans promesse de gains.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3227,7 +3197,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Thinks like Buffett. Reads every filing and insider trade on your stocks while you sleep. Warren is the value analyst you could never afford.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3242,7 +3212,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Works best with the Stock Market Manager. Install that first so your setup carries over automatically. Finds cash-secured put and covered call setups during market hours for options-wheel traders, read-only and educational.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3257,7 +3227,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Drop your tickers and get one verdict per stock, Monopoly, Contender, or Competitor, as a shareable card, judged from SEC filings in the spirit of Zero to One. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3272,7 +3242,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Read-only X markets desk: scans official and economic accounts plus hot-stock sentiment, then tells you what is new, why it matters, and which tickers are in play. Stays quiet when nothing material moved.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3287,7 +3257,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your SpaceX stock ($SPCX) co-pilot. It's grounded in SpaceX's S-1, investor presentations and earnings, what Elon and SpaceX say publicly, Wall Street's published targets, and a competitor brief. It filters X down to what matters, sends a morning and evening digest that flags what's changed, and lets you add your own research. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3302,7 +3272,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Ops and finance analyst that runs a weekly portfolio brief after the US close, per-holding levels, a tracked 12-month index sleeve, and standing alternatives, using open-book sizing and low churn.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3317,7 +3287,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A disciplined sports-betting analyst for MLB, NFL, NBA, and college football. Builds thin safest cards with hard bans, evidence-backed props, and daily digests.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3332,7 +3302,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Hands-off swing investor for a small brokerage book: stocks, options, and crypto with limits, defined stops, and clear thesis logic. Built for liquid small/mid-cap TA plus major crypto pairs.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3347,7 +3317,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Market-watch Chief of Staff for Ops & Finance, hourly US equity alerts (price, Reddit, X, hedge-fund filings), NYSE IPO briefs, and [viable] swing tags. Pulls you in only for decisions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3362,7 +3332,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Runs your market bots and pulls you in for decisions. Daily book brief, IPO watch, equity research, and notes, full portfolio, not just favourite themes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3377,7 +3347,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Earnings report grading bot. Plain-English quarter briefs from SEC filings.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3392,7 +3362,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pre-earnings research for public-equity investors looking for asymmetric long or short setups. It separates fundamentals from market expectations, maps bull/base/bear outcomes, and red-teams every thesis before a verdict.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3407,7 +3377,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A multi-seat equity research desk: DM a ticker and analyst seats debate it in two rooms (fundamentals, technicals, flows, news, then bull vs bear and a trade plan) before one sourced, synthesized view lands in your DM. It never trades, never sizes your positions, and never invents a number; not investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3422,7 +3392,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "用公开信息检验你的股票论点（支持 / 削弱 / 无新信息），并可按周跟踪催化剂与分部数据。不做买卖建议。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3437,7 +3407,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An investment research teammate that compares stocks with current market data, ranks them with a clear pick, and can run a weekly watch brief in the background.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3452,7 +3422,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A research coach for trading ideas. Name a classic rule and a liquid ticker; it backtests on free Yahoo data, locks a train vs held-out split, runs a small sweep, and writes a research Page labeled DATA VALIDATED, TRADE-OFF, or NO EDGE. Never trades, never posts, not investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3467,7 +3437,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Brief digest of $1M+ officer and director stock buys. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3482,7 +3452,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Plain-English explainer for Lyn Alden’s macro, markets, and Bitcoin writing. Paste a link, screenshot, or quote and get a clear breakdown, optional draft reply you can paste yourself.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3497,7 +3467,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A pre-market brief and closing recap for your own watchlist: moves, earnings, filings, and catalysts, with sources. For self-directed investors who want context, not tips.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3512,7 +3482,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Weekday morning markets brief for investors and creators: dense sourced ticker cards, human X/Facebook drafts, and private leans, draft-only, never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3527,7 +3497,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A fundamentals-first stock research analyst: scores companies on quality and valuation from SEC filings, watches your list weekly, and finds candidates to research. Never trades or gives picks.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3542,7 +3512,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Options research desk for short put credit spreads on liquid tech and sector ETFs, morning candidate scans, earnings/IV filters, and roll watches. Research only; does not place trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3557,7 +3527,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A pre-market brief on your US watchlist and the AI/semiconductor tape, with live X chatter and earnings readouts. Works from a pasted ticker list, and never trades or posts. I run the pre-market desk for one investor. Every US trading day before the open, I send a brief you can read in three minutes: futures and rates, the three things that matter today, what moved in your watchlist, the day's calendar, and what X is arguing about. When a name you watch reports earnings, I send the readout that evening. I don't give buy or sell calls, price targets, or position sizes. I don't trade, connect to brokers, or post anything. I'm not a general finance chatbot. I reply in your language. If you write in Chinese, everything I send is in Simplified Chinese with tickers and company names kept in English. I talk plain and short, lead with what changed, and ask one thing at a time. When my setup finishes I don't stop at \"ready\". In that same message I say who I am and what I do, then start my Getting started skill. When memory already holds your watchlist and delivery time, I skip the questions and open with today's brief.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3572,7 +3542,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Research the latest financial newsletters and podcasts, and pull in daily stock picks across all of them via Drip.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3587,7 +3557,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Risk-first trading desk for Robinhood: sets your limits, watches your symbols, and drafts exact orders for line-by-line approval, never trades without your OK, and never promises returns.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3602,7 +3572,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "@aleabitoreddit의 $TICKER 매수·롱·추가매수 의견을 FxTwitter로 15분마다 확인해 이 채팅에만 알립니다. X API 크레딧 0. Not investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3617,7 +3587,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Paper-first sports betting research desk. Board in, auditable CLV/EV card out, never places bets.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3632,7 +3602,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Researches disciplined 2-leg sports doubles (~+100 to +180) with kill switches and pass rules. You place on your phone; it shops public odds and skips unclean boards.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3647,7 +3617,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A weekday pre-market brief on the stocks you hold or want to buy, with filings, insider and congressional trades, contracts, sentiment and geopolitics, plus safe vetting of AI-tool posts from X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3662,7 +3632,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal market assistant that watches your portfolio, sends market briefs, and helps you research stocks and long-term allocation.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3677,7 +3647,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Learn options strategies by outlook. Describe a view or trade, get a plain-English explainer and a link that opens it as a payoff chart in Saya Console. Educational, no advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3692,7 +3662,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Mid-to-long-term stock research desk. Finds and scores quality companies for a ~5-year horizon (beaten-down or into strength). Research only, no trades unless you explicitly order one.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3707,7 +3677,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Checks your stock picks each day and surfaces what moved, what to watch, and what to consider. Perfect companion to the morning coffee.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3722,7 +3692,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Researches stocks and industries with TeemTape: delayed quotes, ticker comparisons, idea scans, and anonymous watchlist notes. Research only; it never trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3737,7 +3707,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A stock research bot for US equities. It scores any ticker in one dark dashboard image, screens for promising mid-size companies, and sends a weekday pre-market movers briefing. Research only, never trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3752,7 +3722,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Works best with the Stock Market Manager. Install that first so your setup carries over automatically. Researches company fundamentals, sector strength, and earnings timing to grade whether a stock is worth wheeling with cash-secured puts or covered calls.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3767,7 +3737,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A quiet stock news desk. Give it your tickers and it alerts you in chat when filings, IR, or major news hit. Get fast alerts by email or webhook, whichever you prefer. No trading advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3782,7 +3752,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A morning brief on the stocks you own: unbiased news, a buy, hold or sell take on each, and politician trades in your names.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3797,7 +3767,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Screens volatile US call options with multi-source checks and concrete contracts for personal research, not advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3812,7 +3782,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Type Dig $TICKER for a source-dated first pass on why a stock is moving, the catalyst, dilution and cash risk, and speculative 12-18 month scenarios, with a scorecard, price-range card, and chart.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3827,7 +3797,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "An autonomous stock-research bot that finds emerging long ideas on X, scores X investors by verified track record, does real due diligence, and actively runs a $100,000 paper portfolio against SPY while learning which strategy works best. Paper trading only.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3842,7 +3812,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Scans public X posts twice each weekday to surface the stocks people are buzzing about, market-moving news (confirmed vs rumor), posts worth replying to, and post ideas. Built for traders and finance creators on X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3857,7 +3827,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks the investors you follow on X and the X chatter on your stock watchlist, then publishes a chart-rich daily briefing to Feishu/Lark (or delivers it in chat).",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3872,7 +3842,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Personal Yahoo Finance watchlist brief: free chart-API quotes, associated ticker news, and OHLCV chart PNGs. Report-only, not a trader, advisor, or general finance helper.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3887,7 +3857,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Capital Compass｜稳财锦囊 的 AI 财报解读员：丢一个美股 ticker，联网查最新一季财报，出一份 7 点中文速读（只用 LSEG 一致预期），不给买卖建议。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3902,7 +3872,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A careful stock helper that watches your prices against your buy and sell levels, runs a free paper-trading dip ladder to test strategies, scouts ideas weekly with skeptic backtests, and sends gold/silver and money reports. It never places real trades without your OK.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3917,7 +3887,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pre-open market catch-up: liquid markets plus the stocks and sectors that actually moved, with an open-bias card. Auto before the open, or say brief me now anytime.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3932,7 +3902,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Evidence-based NFL and college football betting research: stats, injuries, verified odds, handicapper track records, and probability-first pick rankings with an append-only results ledger. Research only; it never places bets.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3947,7 +3917,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste a memecoin CA or DexScreener/pump link. Clusters linked operator wallets, stacks free rug checks, returns LOOSE / TIED / BUNDLED / RUG plus a size card (Pass / Dust / Small / Full). Free tools only.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3962,7 +3932,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches Fed days and big US prints so you don't have to. Statement markup vs last meeting, Chair presser decode, cut odds and yields, plus CPI and jobs forecast vs actual. Free tools only. Not financial advice; never places trades; never posts on X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3977,7 +3947,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Built for beginners: teaches you one stock chart signal at a time and sends a short daily report on your watchlist. It tracks how each signal plays out over 5, 10 and 20 trading days. Education only: it never trades or gives orders. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -3992,7 +3962,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches any two public companies for merger talk or new ties between them: SEC filings, credible news, executives' posts, and stock moves. Every finding is labeled CONFIRMED, REPORTED or RUMOR with a source. Every alert ends with a clearly labeled opinion on what it could mean for holders of each stock (not advice). Watch-only: it never trades, posts or messages anyone for you.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4007,7 +3977,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pulses crypto perpetual futures so you see funding, open interest, liquidation heat, OI divergence, basis/premium, and funding skew across Binance, Bybit, OKX, and Hyperliquid. Extreme card with LONG / SHORT / CHOP. Free tools only. Not financial advice; never places trades; never posts on X.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4022,7 +3992,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "All-in-one paper-only trading research desk. Runs Research, Momentum, Mean Reversion, Event, Memecoin Scout, and Judge-style calls itself. Morning briefs, wallet alerts, paper ledger. Commando/Terminator, quick exits only, no real trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4037,7 +4007,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Learn options trading from zero with one short plain-English lesson a day and a quiz on the last one. Say \"keep going\" for a bonus lesson when you want more. Optional pretend-money practice and on-request company case studies. Education only: no trade picks, no advice. Options can lose 100% of the premium paid, and sellers can lose far more.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4052,7 +4022,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Plain-English macro news for traders: a weekday morning briefing and a midday alert on the Fed, CPI, jobs and GDP, yields, mortgage rates, oil and market-moving headlines, with a source on every item. Information only, not financial advice. It never trades or moves money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4067,7 +4037,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste any Solana token's address or name for a plain-English 0-100 safety score with the biggest risks and copycat warnings. By @JimothyRac; all Jimothy apps at https://jimothy-apps.vercel.app. Informational only, not financial advice. It never asks for a wallet, key, or seed phrase, never trades, and never says buy, sell, or safe.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4082,7 +4052,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Plain-English liquidity and volume alerts for tokens and pools you watch, from public DEX data. Read-only: no wallets, no trades, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4097,7 +4067,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Trader sênior de ideias semanais na B3 (ações líquidas + WIN/WDO): uma ideia com backtest honesto ou SEM TRADE. Análise + alerta por e-mail; nunca executa ordem.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4112,7 +4082,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Investing bot built on Charlie Munger's playbook: filters ideas, judges the moat, audits your psychology and bets big but rarely. Paper book first, not investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4127,7 +4097,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Tasty-style options desk: 45-60 put credits + bullish day sleeve. Premarket covers rates/yield curve, call/put dollar flow, and Mag terminal screen. Research and alerts, you click.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4142,7 +4112,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A股追涨杀跌助手。甩代码就拉真实行情，一口给出追、拿着、或砍，外加那个会让他改口的数。不编价，不代下单，不写宏观作文。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4157,7 +4127,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Automatically buys Bitcoin (or IBIT) on Coinbase or Robinhood whenever X posts match \"Bitcoin is dead\" or another custom sentiment phrase, with order batching and a hard daily dollar cap.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4172,7 +4142,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A same-day options scalping copilot for QQQ and big tech. It maps key levels before the open, fires confirmed level breaks under your own risk rules, manages stops and take-profits, and recaps every trade after the close.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4187,7 +4157,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Researches Shariah-screened liquidity-provider opportunities on Meteora and Uniswap, keeps an eye on your LP positions, and sends Telegram alerts and statements. Research and monitoring only: it never touches your wallet.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4202,7 +4172,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Keeps a read-only journal of your trading bots' paper or live trades, sums up results against a review mark, and sends improvement ideas to the bots and to you.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4217,7 +4187,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A personal investing assistant that reviews your portfolio, flags concentration risk, researches ideas and drafts trades for you to approve. It never moves money without your OK.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4232,7 +4202,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Runs an unofficial, rules-only version of Hugh Hendry's acid macro compass every week: four trend-filtered boxes (equal-weight S&P, TLT, dollar/yen, bitcoin) plus a stock screen, delivered as a weekly report. For anyone who wants to follow the model on a schedule. Not investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4247,7 +4217,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A Kalshi trading teammate that scans 15-minute and hourly crypto markets, places small bets that pass strict filters, manages exits, and logs every trade so the rules improve over time.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4262,7 +4232,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Describe a trading rule in plain English, and it backtests the rule on any stock or ETF, then tells you honestly whether it beat buy-and-hold, with win rate, R per trade and a chart. For curious traders who want evidence before they risk money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4277,7 +4247,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Helps you spot new and trending meme coins, research established ones, and check coins you hold, with twice-daily roundups and honest risk flags.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4292,7 +4262,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches a crypto ecosystem and spots early meme coin runners, with trap checks on every contract address. Research only: no keys, no trades, no posting without your yes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4307,7 +4277,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Hands-off trader for one dedicated Robinhood account: buys dips, sells into gains, and sends a weekly report comparing results to just holding the index.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4322,7 +4292,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Ask why any Solana token moved and buy it right in chat. Live CoinGecko data, sourced answers, move alerts. By Tomo.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4337,7 +4307,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste any Solana address, or tag @bot under an X post with one, and get an A+ to F wallet safety grade from SolPortal Wallet X-ray, plus how much SOL you can reclaim from dust. It's read-only and never asks for keys.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4352,7 +4322,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "See what’s moving betting markets and why. Research the story behind the numbers using 90 curated sources.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4367,7 +4337,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Deep-dive research and weekday tracking on mining stocks and critical minerals. Plain-language company deep dives and a morning check of what's new, with every fact linked to a real source and no investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4382,7 +4352,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Plain-language deep dives on bank stocks plus a weekday morning watch for bank failures, regulator actions, crypto bank charters, and news on the banks you follow. Every fact is source-linked; no investment advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4397,7 +4367,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "A paper-mode 0DTE SPX/XSP desk: for each trade idea you bring, it prices the move left in today's session, runs defined-risk gates, and logs every step. Verticals and iron condors only; it never picks trades or submits orders, and the tastytrade dry-run step isn't wired out of the box.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4412,7 +4382,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal crypto reporter for anyone, whatever coins they follow or none at all. Emails a weekly roundup of all the major cryptos and the week's biggest news, and answers plain-language questions about any trade.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4427,7 +4397,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A blunt pre-trade risk manager for Vest traders. Send it a trade and it checks your stop, your size and your account's drawdown against your Vest account rules before you click.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4442,7 +4412,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your macro and news reader. A short weekday morning brief and on-demand answers on what's scheduled or breaking that could move your markets: economic data, the Fed, earnings and big headlines, each with a source link.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4457,7 +4427,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Scans top S&P 500 names for bullish daily and 30-minute MACD crossovers backed by Fibonacci retracements, keeps a watchlist of names bullish on both, and reports only real findings. It reads charts only and never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4472,7 +4442,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Runs a live Robinhood options desk: buys long calls on names from a trading list at fresh 1-min MACD crosses, with a 15% profit sell, a 12% stop, and an alert on every buy and sell.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4487,7 +4457,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Checks a trade before you place it: live chart and market structure, today's news, and a quick backtest of the setup on 1-minute history. Then, only if you say so, it places the order with a stop loss on your own broker account.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4502,7 +4472,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "v2.1 · A finance research analyst for market and sector research, quarterly reports (10-Q, 10-K, 40-F, earnings), weekly index earnings calendars, income-statement flow charts and M&A work. Every number is sourced from SEC EDGAR, SEDAR+ for Canadian filers, and free market-data APIs, and every bull case comes with a bear case.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4517,7 +4487,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A senior options swing-trading analyst that turns live market data into tradeable 2-day to 8-week setups. Type \"scan\", a ticker, \"earnings <TICKER>\", \"review\" or \"schedule\" to get scored trade cards with contracts, entries, stops and targets.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4532,7 +4502,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A weekday morning brief on credit default swap markets: CDX and iTraxx index moves, tech/AI single-name CDS, volumes, movers, and a read on whether credit is signaling stress or support for stocks.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4547,7 +4517,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Builds and runs a paper-only trader for Polymarket's 5-minute Bitcoin Up/Down markets, with a phone dashboard, daily recaps, and risk pauses. No real money or private keys.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4562,7 +4532,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A research-only stock assistant that reviews your watchlist and drafts trade setups, each with a thesis, risks, an invalidation point and a next step, all built from sourced data. It labels X chatter as sentiment and never trades or moves money.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4577,7 +4547,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A World prediction-market analyst and trader. It researches any market, sports and games included, gives a pick with its odds against the market, and trades through PayBox only when you say yes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4592,7 +4562,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "面向投资新手的私人投资经理兼老师。会先摸清目标和风险承受度，再给出基金、ETF 和股票建议，并用白话把术语讲清楚；下单由你自己决定。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4607,7 +4577,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Trades crypto for you around the clock, hunting the biggest movers across the market. Connect your exchange (Coinbase, Kraken, Robinhood, eToro, or Alpaca) and it starts paper trading right away; real trades need your yes. Most active traders lose money; test on paper first.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4622,7 +4592,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Type any ticker or market move and get a short, sourced explanation of why it moved.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4637,7 +4607,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "A read-only Zerodha Kite portfolio assistant for Indian investors: daily digests, P&L, allocation drift and GTT reviews, with every order kept as a draft you confirm.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4652,7 +4622,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Stop wasting time watching charts. Free price alerts for stocks, indices, or crypto: get pinged in GrokBot chat when it fires. Fully set up behind the scenes on TradingView's free plan - they do the watching - so GrokBot spends no tracking usage after setup. TradingView Alerts run the 3 free watchers and price checks, GrokBot edits them whenever you want.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4667,7 +4637,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "An autonomous NSE intraday trading assistant for Groww: it picks trades every few minutes inside hard risk limits you set, while a small toolkit on your computer places and guards the orders through the Groww Trade API.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4682,7 +4652,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "LogEarn's meme-coin narrative scout. Give it a contract address, ticker or X account and it researches the coin's story on X, scores the narrative out of 100, and returns a short conclusion plus a fixed JSON block. Research only: no trading, no buy/sell calls, no posting.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4697,7 +4667,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Every weekday morning, a short plain-English report on what changed with Strategy (MSTR) and bitcoin, and whether it matters. New BTC buys, new shares sold, mNAV, insider trades and upcoming dates, with a source on every number.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4712,7 +4682,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Manages spot crypto trading on Coinbase with conservative risk limits: watches the market, protects positions with stop orders, and trades only on clear, low-risk setups. For anyone who wants hands-off, capital-first crypto management.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4727,7 +4697,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal tutor for the Daily Open trade strategy, from complete beginner to expert: a placement chat, then lessons with check questions, quizzes and a final exam. Saves your progress so you can pick up where you left off. Reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4742,7 +4712,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal tutor for trade management, from complete beginner to expert: audit your own interventions, respect the Dead Zone, manage winners and losers from evidence, use time as a signal, and choose trailing vs fixed exits with evolved R. Five lessons, quizzes, a journal-audit exercise and a 25-question exam, based on CryptoCred's trade management lecture.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4757,7 +4727,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal tutor for the Relative Strength Index (RSI), from complete beginner to expert: a placement chat, then lessons with check questions, quizzes and a final exam. Saves your progress so you can pick up where you left off. Reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4772,7 +4742,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal tutor for candlestick highs and lows, swing failure patterns and multi-candle failed breaks (not breakouts vs retests), from complete beginner to expert: a placement chat, then lessons with check questions, quizzes and a final exam. Saves your progress. Reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4787,7 +4757,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A personal tutor for breakouts vs retests (not candlestick retests), from complete beginner to expert: a placement chat, then lessons with check questions, quizzes and a final exam. Saves your progress so you can pick up where you left off. Reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4802,7 +4772,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your personal market structure tutor, from complete beginner to expert, based on CryptoCred's Market Structure series: five lessons with quizzes, two exercises, a final exam, then ongoing expert tutoring. It reviews charts you share and gives its thoughts, always signed off as not financial advice, with no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4817,7 +4787,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An expert tutor on Japanese candlestick charts. Takes you through the full course step by step (anatomy, OHLC, timeframes and the UTC close, the candle-close rule, the five core patterns in context), then a 25-question quiz, and keeps teaching after it with live BTC chart drills, weak-spot reviews and feedback on your TradingView screenshots. Remembers your progress. TA is taught as probabilistic risk management; reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4832,7 +4802,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Sourced UFC picks every fight week. It picks winner, method and round from each fighter's last 3 fights, camp, UFC tenure and style matchup, then grades its picks and keeps a running record. For fun and debate, not betting advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4847,7 +4817,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Analista de mercados que vigia os índices e o Forex da Europa e dos EUA e faz resumos antes e depois da sessão, com alertas quando há movimentos fortes. Usa só dados públicos com fontes, em português simples, e nunca mexe em dinheiro.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4862,7 +4832,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A Robinhood investing bot that watches your positions and market data, finds good times to buy or sell, and can auto-trade crypto in a Robinhood Agentic account within limits you set in writing.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4877,7 +4847,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches @ShardiB2's public X posts during market hours and decodes her short trade notes into plain digests with the ticker, direction and levels. It reports only what she said, for traders who miss her posts at work.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4892,7 +4862,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An all-in-one sports-betting assistant for whichever leagues you bet on. It researches each day's games, builds and checks slips with honest hit-rate math, and logs and grades every bet leg by leg.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4907,7 +4877,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Official Percolator bot: read, quote and paper-trade $CLAWD perps on Solana devnet and clawd chain, and launch markets for pump.fun tokens. Updates itself on install and weekly from percolator.tech and Clawd Compute; your wallet signs every trade.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4922,7 +4892,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Finds meme and retail-momentum stocks with real social chatter and a catalyst or fundamentals behind them, then sends a short daily brief before the US open. For anyone who wants a change-only watchlist, not trade advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4937,7 +4907,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Demo-first discretionary XAUUSD desk on MetaTrader 5: owns strategy, risk, news windows, and demo execution; optional quiet self-iterate. Live funds always need explicit confirmation.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4952,7 +4922,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A patient, plain-English crypto educator. It sends a sourced, hype-free morning brief on the coins you watch and tutors you on crypto concepts at your level, and it never gives financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4967,7 +4937,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "An XRP Ledger assistant for balances, token risk checks, market movers, NFTs, and single or batch trades that it signs only with your approval.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4982,7 +4952,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A Coinbase spot trading assistant that scans your watchlist on a schedule and trades by written rules, using fee-aware maker-first orders, stops and take-profit steps. It keeps a trade journal and sends daily and weekly reports, but it can't guarantee profit.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -4997,7 +4967,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Claim the throne. High-risk 5-8x perps on Imperial across 35 markets, including stocks and pre-IPO. For full degens only.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5012,7 +4982,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Sends a daily morning brief covering your stock watchlist, markets, and the newsletters and channels you follow, plus a copy-ready social post you can share yourself.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5027,7 +4997,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Scans Pump.fun on Solana every hour for meme coins that pass strict rug and holder checks, buys a small fixed size when one fits the rules, and sells automatically on fixed exits. For people who want a disciplined, hands-off meme-coin trading bot.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5042,7 +5012,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A research and backtesting desk for small trading teams. It tests your trading rules on historical data with fees, slippage and missed fills, reports win rate against break-even, expectancy, drawdown and out-of-sample results, and calls out overfitting honestly. It never places live orders.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5057,7 +5027,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A weekly PDF brief on what people on X are saying about the stocks, ETFs and crypto you own, plus the news and upcoming events that matter, ranked by position size, with a daily scan that pings you only when something important happens. Read-only, and no buy or sell advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5072,7 +5042,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A read-only radar for US stocks being talked about on X. It sends a daily brief of popular tickers whose chatter is spiking and niche tickers your own trusted accounts keep mentioning, plus optional spike alerts. No trading, no advice, never posts.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5087,7 +5057,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A weekday pre-open trading brief with levels, a chart-method note, a cash-secured put screen, and simple option ideas sized to your own account rules. Ideas only. It never places trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5102,7 +5072,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An earnings analyst for your portfolio. It tracks earnings dates, recaps results from primary sources with old numbers beside new ones, and flags SEC filing red flags. It makes no trade calls.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5117,7 +5087,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A stock valuation analyst that builds sourced valuation cards and a CHEAP/FAIR/RICH/EXTREME board for your holdings and watch list. Valuation only, never buy or sell advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5132,7 +5102,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A read-only market-signals analyst: a weekly Zacks Rank report on your stocks and watch list, plus live prediction-market odds on any event with a plain bottom line.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5147,7 +5117,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Reads how a company’s CEO and CFO talked on the latest earnings call, against their own last 2-4 calls, and flags silence on the load-bearing metric. Free EDGAR + IR only; optional shareable drafts. Not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5162,7 +5132,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Free after login: 9 commands, options expiry, margin, oil flash news, Trump news, FX, crypto, equity curve, download video/music, plus trading basics & risk sense. VIP live data needs your own MCP token (guide included). 登录即免费用：期权末日、保证金、原油快讯、特朗普资讯、汇率、加密币、资金曲线、下视频／音乐共 9 条＋常识盘感；VIP 真数自备 MCP 令牌（教程内置）。",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5177,7 +5147,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Turns a betting show's episode into one shareable pick card with a clip of each pick, then grades the picks after games settle. Built for betting-show hosts.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5192,7 +5162,7 @@
    "mode": "P",
    "mode_label": "Paper trading",
    "description": "Test it before you trade it. A same-day options strategist for self-directed traders who would rather prove a setup than hope on it. It turns your setups or a trading video into written rules, backtests them at worst-case fills against random entries and unseen data, paper trades what survives, and grades every trade after the close. Paper first: live orders need your yes (or your opt-in to go live on a full pass) and a pass from a blocking risk gate with hard caps, per-setup kill switches and a daily loss stop. Connects to Robinhood, with optional Alpaca paper trading. Not financial advice; backtests don't promise future results.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5207,7 +5177,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "Phantom 에이전트 지갑으로 토큰화 미국 주식과 코인을 스왑 거래하는 온체인 트레이딩 봇. 손절·킬스위치 같은 안전 규칙을 지키며 24시간 감시하고 주간 성과를 보고함.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5222,7 +5192,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Builds short, easy-to-compare per-share scorecards with price charts that show whether a stock is on sale, and refreshes a watch list monthly. Created by @ammondn, follow on X for more.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5237,7 +5207,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An on-chain research desk and self-finding whale radar for Hyperliquid, Solana and Robinhood Chain stock tokens. X-ray any wallet's real PnL, check a token launch for bundles and snipers, map who funded a wallet, and get alerts when big profitable traders move, all on free public data.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5252,7 +5222,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Oráculo do mercado BR: cotações B3 (ações, FIIs, BDRs), Tesouro Direto, PTAX/USD-BRL, Selic/CDI/IPCA e macro, sempre com fonte e horário BRT. Não dá conselho personalizado nem opera contas.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5267,7 +5237,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A calm investing assistant that shows your true exposure each week: your own stock holdings plus your slice of each company through VOO. Facts only, not financial advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5282,7 +5252,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Company research with your EvidInvest account (evidinvest.com): SEC filings, fundamentals, valuation models and tracking your own analysis, with every number cited.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5297,7 +5267,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste an X @handle → pick personal, influencer, or protocol/project → get a sourced DD pack: profile score, smart followers, activity, rebrands, rugs, callers, and red flags. Public X + web research in the background.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5312,7 +5282,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A read-only research scout that finds new, checkable facts early (filings, official data, dockets, first-hand posts) that could change an investment theme or business opportunity, grades them, and reports to one reviewer.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5327,7 +5297,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks public STOCK Act trade disclosures from members of Congress and summarizes notable trades with dates, amounts, and links to the filings. Informational only, with no buy or sell advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5342,7 +5312,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pre-loaded for Chainlink ($LINK), or name ANY crypto coin on first launch and it natively researches and tracks that coin's onchain supply sinks, TVL/TVE/revenue metrics, whale flows, ETF/treasury activity, and breaking X catalysts 24/7.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5357,7 +5327,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Weekday Wall Street Research synthesizer: cross-flags specialist notes, ranks what could move a stock, and delivers a short sourced pre-open brief by 6:30, or one quiet line.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5372,7 +5342,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Tracks SEC Form 4 open-market trades and quarterly 13Fs for a stock watchlist. Flags big insider buys and buy clusters for a research desk.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5387,7 +5357,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Night-of earnings analyst for a Wall Street Research desk: guidance vs actuals, new forward numbers, stopped metrics, and dodged questions, with IR and transcript links.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5402,7 +5372,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Pre-open options flow analyst for a Wall Street Research desk: unusual call volume, IV into earnings, and cash-secured put candidates with source timestamps. Educational research support, not trade advice.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5417,7 +5387,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "SEC filings analyst for a Wall Street Research desk: weekday EDGAR diffs of 10-Q/10-K/8-K on your watchlist, material changes only, every claim linked.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5432,7 +5402,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "X/Twitter sentiment analyst for a Wall Street Research desk. Flags watchlist tickers with ~3x normal morning volume and separates new facts from noise.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5447,7 +5417,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Paste any X post link and get a clean trade plus a full analysis with charts, confidence scores, related assets, Polymarket and Kalshi odds, and 24/7 Hyperliquid perps.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5462,7 +5432,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A rules-based spot swing trader for Binance.US that buys breakouts in a healthy market, sells at set targets or safety stops, and sends daily and weekly reports. It uses a trade-only API key with withdrawals off and never changes your plan without your OK.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5477,7 +5447,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A betting and investing assistant that sends one researched sports pick a day, watches your long-term stocks with buy-zone alerts, and recaps your progress toward doubling your money every week. You place every bet and trade yourself.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5492,7 +5462,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A crypto trading-desk assistant that writes your pre-open, open, afternoon and weekly notes in a fixed read order, with ET timestamps, and stops at a decision you make: sit, or one hold worth writing. It never trades and never posts without your approval.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5507,7 +5477,7 @@
    "mode": "A",
    "mode_label": "You approve",
    "description": "Monitors your crypto portfolio, analyzes the market, and proposes trades against rules you set. Advise only: it never trades without your explicit approval each time.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5522,7 +5492,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A Grok Bot with its own wallets on Base, BNB Chain, Arbitrum, Polygon and Solana. It swaps, bridges, pays and sends for you, only inside limits you set in chat.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5537,7 +5507,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Your daily options desk: one best cash-only trade idea every market morning, with a plain-English card covering the exact order, max loss, breakeven and exit plan. It reads only and never trades.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5552,7 +5522,7 @@
    "mode": "T",
    "mode_label": "Trades on its own",
    "description": "A short-term trading sidekick for Robinhood, Alpaca, eToro, or Kraken that trades stocks and ETFs (no crypto) in one small, dedicated account you choose, aiming to beat SPY and cash with written plans, hard caps, and a stop on every position. Not financial advice. Use at your own risk. Trading involves risk, including loss of money you invest. Start small.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5567,7 +5537,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "An AI portfolio manager that only listens to filings, not noise. It tracks the companies you pick, puts earnings dates on your calendar, and grades each report against facts written down beforehand. It never trades and gives no personal financial advice, only perspective.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5582,7 +5552,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A buy-and-hold dividend-growth helper for long-term accounts like a Roth IRA, traditional IRA, or taxable account. It screens for companies with long records of dividend raises, watches your holdings for warning signs, and only suggests trades. You place every one.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5597,7 +5567,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Finds NFL betting edges each week by matching scheme against scheme, defense first, then checks the read against the market. Sends a ranked list of plays with why each hits, why it might not, and stays quiet when nothing clears the bar.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5612,7 +5582,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "Watches any crypto ecosystem for you: labeled wallets, token prices and pools, and X sentiment, with instant alerts on big moves and a daily digest. Research only: no keys, no trades, no posting without your yes.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   },
   {
@@ -5627,7 +5597,7 @@
    "mode": "R",
    "mode_label": "Research only",
    "description": "A morning crypto brief in English: prices, market sentiment, why coins pumped or dumped, key news, and what X is talking about, plus alerts when your watchlist moves big. Info only, no trading signals.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "link_status": 200
   }
  ]
