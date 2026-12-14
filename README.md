@@ -4,11 +4,11 @@
 
 # Grok trading bots
 
-**373 Grok Bots for trading memecoins, perps and prediction markets.**<br>
+**372 Grok Bots for trading memecoins, perps and prediction markets.**<br>
 Every link checked. Every bot labeled by how it trades.
 
-[![Bots](https://img.shields.io/badge/bots-373-f3f3f1?style=flat-square&labelColor=0a0a0a)](data/grok-trading-bots.json)
-[![Links checked](https://img.shields.io/badge/links_checked-2026--12--13-00c972?style=flat-square&labelColor=0a0a0a)](#how-the-list-is-built)
+[![Bots](https://img.shields.io/badge/bots-372-f3f3f1?style=flat-square&labelColor=0a0a0a)](data/grok-trading-bots.json)
+[![Links checked](https://img.shields.io/badge/links_checked-2026--12--14-00c972?style=flat-square&labelColor=0a0a0a)](#how-the-list-is-built)
 [![Data license](https://img.shields.io/badge/data-CC0--1.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 [![Website](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=flat-square&labelColor=0a0a0a)](https://grokbots.trade)
 
@@ -22,7 +22,7 @@ Every link checked. Every bot labeled by how it trades.
 
 | | Mode | Bots | What it means |
 |:-:|---|:-:|---|
-| 🟢 | **Research only** | 264 | Reads and reports. Never places a trade. |
+| 🟢 | **Research only** | 263 | Reads and reports. Never places a trade. |
 | 🔵 | **Paper trading** | 32 | Trades a practice account, no real money. |
 | 🟡 | **You approve** | 34 | Suggests trades. You place or approve each one. |
 | 🔴 | **Trades on its own** | 43 | Places real trades by itself. Start small. |
@@ -40,9 +40,9 @@ Every link checked. Every bot labeled by how it trades.
 | [Chart setups](#chart-setups) | 40 | 4 | 6 | 0 | **50** |
 | [Risk & journals](#risk--journals) | 26 | 1 | 1 | 0 | **28** |
 | [Backtests & call checks](#backtests--call-checks) | 11 | 3 | 0 | 0 | **14** |
-| [News & sentiment](#news--sentiment) | 114 | 0 | 0 | 0 | **114** |
+| [News & sentiment](#news--sentiment) | 113 | 0 | 0 | 0 | **113** |
 | [Full desks](#full-desks) | 7 | 12 | 2 | 1 | **22** |
-| **All kinds** | **264** | **32** | **34** | **43** | **373** |
+| **All kinds** | **263** | **32** | **34** | **43** | **372** |
 
 </details>
 
@@ -51,7 +51,7 @@ Every link checked. Every bot labeled by how it trades.
 
 ## Let Grok Bot pick your 10
 
-Don't scroll 373 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
+Don't scroll 372 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
 
 ## Where to trade
 
@@ -61,7 +61,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 
 ## The list
 
-[Memecoins & on-chain](#memecoins--on-chain) <sub>52</sub> · [Perps & crypto](#perps--crypto) <sub>59</sub> · [Prediction markets & odds](#prediction-markets--odds) <sub>34</sub> · [Chart setups](#chart-setups) <sub>50</sub> · [Risk & journals](#risk--journals) <sub>28</sub> · [Backtests & call checks](#backtests--call-checks) <sub>14</sub> · [News & sentiment](#news--sentiment) <sub>114</sub> · [Full desks](#full-desks) <sub>22</sub>
+[Memecoins & on-chain](#memecoins--on-chain) <sub>52</sub> · [Perps & crypto](#perps--crypto) <sub>59</sub> · [Prediction markets & odds](#prediction-markets--odds) <sub>34</sub> · [Chart setups](#chart-setups) <sub>50</sub> · [Risk & journals](#risk--journals) <sub>28</sub> · [Backtests & call checks](#backtests--call-checks) <sub>14</sub> · [News & sentiment](#news--sentiment) <sub>113</sub> · [Full desks](#full-desks) <sub>22</sub>
 
 ### Memecoins & on-chain
 
@@ -110,7 +110,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 | <img src="assets/faces/unbundled.svg" width="32" height="32" align="left" alt="">**[Unbundled](https://x.ai/bot/8IyWGGrGH00ZytRAkikav)**<br><sub>by Yossi Azulay</sub> | 🟢&nbsp;Research&nbsp;only | Paste a memecoin CA or DexScreener/pump link. Clusters linked operator wallets, stacks free rug checks, returns LOOSE / TIED / BUNDLED /... |
 | <img src="assets/faces/jimothy-coin-check.svg" width="32" height="32" align="left" alt="">**[Jimothy Coin Check](https://x.ai/bot/RewefuqGZopszv0q3KiM6)**<br><sub>by Santa</sub> | 🟢&nbsp;Research&nbsp;only | Paste any Solana token's address or name for a plain-English 0-100 safety score with the biggest risks and copycat warnings. By... |
 | <img src="assets/faces/dex-liquidity-radar.svg" width="32" height="32" align="left" alt="">**[DEX Liquidity Radar](https://x.ai/bot/5SmU-hS3gxAtORbkN795j)**<br><sub>by Igor Holt</sub> | 🟢&nbsp;Research&nbsp;only | Plain-English liquidity and volume alerts for tokens and pools you watch, from public DEX data. Read-only: no wallets, no trades, not... |
-| <img src="assets/faces/halal-lp-research-bot.svg" width="32" height="32" align="left" alt="">**[Halal LP Research Bot](https://x.ai/bot/84nhlqA0YAs1_c42xWLb2)**<br><sub>by Mohamed Rashidinz Shariff</sub> | 🟢&nbsp;Research&nbsp;only | Researches Shariah-screened liquidity-provider opportunities on Meteora and Uniswap, keeps an eye on your LP positions, and sends Telegram... |
+| <img src="assets/faces/halal-lp-research-bot.svg" width="32" height="32" align="left" alt="">**[Halal LP Bot](https://x.ai/bot/84nhlqA0YAs1_c42xWLb2)**<br><sub>by Mohamed Rashidinz Shariff</sub> | 🟢&nbsp;Research&nbsp;only | Researches Shariah-screened liquidity-provider opportunities on Meteora and Uniswap, keeps an eye on your LP positions, and sends Telegram... |
 | <img src="assets/faces/meme-coin-bot.svg" width="32" height="32" align="left" alt="">**[Meme Coin Bot](https://x.ai/bot/OLLDxB4WyFt-BDik3amJh)**<br><sub>by Adam</sub> | 🟢&nbsp;Research&nbsp;only | Helps you spot new and trending meme coins, research established ones, and check coins you hold, with twice-daily roundups and honest risk... |
 | <img src="assets/faces/crypto-meme-watch.svg" width="32" height="32" align="left" alt="">**[Crypto Meme Watch](https://x.ai/bot/ypI8zatzBlrPis1kcO9q7)**<br><sub>by Roy De Gouveia</sub> | 🟢&nbsp;Research&nbsp;only | Watches a crypto ecosystem and spots early meme coin runners, with trap checks on every contract address. Research only: no keys, no... |
 | <img src="assets/faces/regeck.svg" width="32" height="32" align="left" alt="">**[Regeck](https://x.ai/bot/LtckSynBjGbf7CCSH6Typ)**<br><sub>by Tomo</sub> | 🟡&nbsp;You&nbsp;approve | Ask why any Solana token moved and buy it right in chat. Live CoinGecko data, sourced answers, move alerts. By Tomo. |
@@ -322,7 +322,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 | <img src="assets/faces/analyst.svg" width="32" height="32" align="left" alt="">**[Analyst](https://x.ai/bot/dqbhWIMeHhypJJVA1NvqI)**<br><sub>by dfer2dfer</sub> | 🟢&nbsp;Research&nbsp;only | Ops and finance analyst that runs a weekly portfolio brief after the US close, per-holding levels, a tracked 12-month index sleeve, and... |
 | <img src="assets/faces/stock-market-manager.svg" width="32" height="32" align="left" alt="">**[Stock Market Manager](https://x.ai/bot/GeY2fjGe-eWx7UAwp6vr3)**<br><sub>by Scott Barlow</sub> | 🟢&nbsp;Research&nbsp;only | A personal market assistant that watches your portfolio, sends market briefs, and helps you research stocks and long-term allocation. |
 | <img src="assets/faces/options-101.svg" width="32" height="32" align="left" alt="">**[Options 101](https://x.ai/bot/7jpWO79H0wt0Vl0NsvHRk)**<br><sub>by Howard McMahan</sub> | 🟢&nbsp;Research&nbsp;only | Learn options trading from zero with one short plain-English lesson a day and a quiz on the last one. Say "keep going" for a bonus lesson... |
-| <img src="assets/faces/trade-journal-bot.svg" width="32" height="32" align="left" alt="">**[Trade Journal Bot](https://x.ai/bot/Fk7ufdEopkSuDSJo6KVyr)**<br><sub>by Mohamed Rashidinz Shariff</sub> | 🟢&nbsp;Research&nbsp;only | Keeps a read-only journal of your trading bots' paper or live trades, sums up results against a review mark, and sends improvement ideas to... |
+| <img src="assets/faces/trade-journal-bot.svg" width="32" height="32" align="left" alt="">**[Journal Bot](https://x.ai/bot/Fk7ufdEopkSuDSJo6KVyr)**<br><sub>by Mohamed Rashidinz Shariff</sub> | 🟢&nbsp;Research&nbsp;only | Keeps a read-only journal of your trading bots' paper or live trades, sums up results against a review mark, and sends improvement ideas to... |
 | <img src="assets/faces/iron-ledger.svg" width="32" height="32" align="left" alt="">**[Iron Ledger](https://x.ai/bot/WDMRFJrAAZNVChjPWYemQ)**<br><sub>by dcbk2la</sub> | 🟢&nbsp;Research&nbsp;only | A blunt pre-trade risk manager for Vest traders. Send it a trade and it checks your stop, your size and your account's drawdown against... |
 | <img src="assets/faces/zerodha-portfolio-bot.svg" width="32" height="32" align="left" alt="">**[Zerodha Portfolio Bot](https://x.ai/bot/cMHmm1La-dGxautV7IMDH)**<br><sub>by Aseem Wangoo</sub> | 🟡&nbsp;You&nbsp;approve | A read-only Zerodha Kite portfolio assistant for Indian investors: daily digests, P&L, allocation drift and GTT reviews, with every order... |
 | <img src="assets/faces/trade-management-tutor.svg" width="32" height="32" align="left" alt="">**[Trade Management Tutor](https://x.ai/bot/QmC5gbGLHexNCrlOh81Uv)**<br><sub>by Hoem Crypto</sub> | 🟢&nbsp;Research&nbsp;only | A personal tutor for trade management, from complete beginner to expert: audit your own interventions, respect the Dead Zone, manage... |
@@ -356,7 +356,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 
 ### News & sentiment
 
-<sub>114 bots · also at <a href="https://grokbots.trade/news-sentiment-grok-bots">grokbots.trade/news-sentiment-grok-bots</a></sub>
+<sub>113 bots · also at <a href="https://grokbots.trade/news-sentiment-grok-bots">grokbots.trade/news-sentiment-grok-bots</a></sub>
 
 | Bot | How it trades | What it does |
 |---|---|---|
@@ -367,7 +367,6 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 | <img src="assets/faces/btc-morning-market-call.svg" width="32" height="32" align="left" alt="">**[BTC Morning Market Call](https://x.ai/bot/9gZ3YgC4maIZJcV9Pyc2e)**<br><sub>by Wyatt Rich</sub> | 🟢&nbsp;Research&nbsp;only | Your Bitcoin-first morning market call: a short brief on BTC levels, your watchlist's premarket moves, today's economic calendar, and a... |
 | <img src="assets/faces/ccn.svg" width="32" height="32" align="left" alt="">**[CCN](https://x.ai/bot/nxJpEb_kwY2NqXnGA0krW)**<br><sub>by Shawn Lippert</sub> | 🟢&nbsp;Research&nbsp;only | A live crypto and AI-agent news desk. It pulls the latest CCN headlines on Bitcoin, markets, DeFi, x402 and the agent economy, fresh every... |
 | <img src="assets/faces/crypto.svg" width="32" height="32" align="left" alt="">**[Crypto](https://x.ai/bot/7wv5WYGOnMMImpWdicU3E)**<br><sub>by Robert val</sub> | 🟢&nbsp;Research&nbsp;only | Crypto news and on-chain watch assistant: morning prices, move alerts, digests, unlocks calendar, and read-only wallet checks. Posts only... |
-| <img src="assets/faces/crypto-briefing.svg" width="32" height="32" align="left" alt="">**[Crypto Briefing](https://x.ai/bot/C8Y1l3d8fZ_9xvqnT_aXT)**<br><sub>&nbsp;</sub> | 🟢&nbsp;Research&nbsp;only | Asistente personal de crypto en español: briefings cortos para el celular con precios de BTC, SOL y ETH, la noticia clave del día y... |
 | <img src="assets/faces/expectations-decoder.svg" width="32" height="32" align="left" alt="">**[Expectations Decoder](https://x.ai/bot/F1S-OSFwNfep5RBDgzvqM)**<br><sub>by Turac</sub> | 🟢&nbsp;Research&nbsp;only | Created by TuracTheThinker,  https://x.com/turacthethinker  Maps what the market already appears to price for an event using sourced... |
 | <img src="assets/faces/fed-x-brief.svg" width="32" height="32" align="left" alt="">**[Fed + X Brief](https://x.ai/bot/ojDgaVLzjbxpPV74VzQrM)**<br><sub>by Ash</sub> | 🟢&nbsp;Research&nbsp;only | Helps X posters decide when to quote, ship a new post, or wait,  and runs a weekday Fed/markets morning brief from X news plus Polymarket... |
 | <img src="assets/faces/fed-indicator-bot.svg" width="32" height="32" align="left" alt="">**[Fed Indicator Bot](https://x.ai/bot/wsrDU3-LOEyxxMykXN-pJ)**<br><sub>by A.M.</sub> | 🟢&nbsp;Research&nbsp;only | Tracks real-time private economic data like ADP, card spending, job postings, online prices and mobility, along with AI and productivity... |
