@@ -4,15 +4,15 @@
 
 # Grok trading bots
 
-**372 Grok Bots for trading memecoins, perps and prediction markets.**<br>
+**371 Grok Bots for trading memecoins, perps and prediction markets.**<br>
 Every link checked. Every bot labeled by how it trades.
 
-[![Bots](https://img.shields.io/badge/bots-372-f3f3f1?style=flat-square&labelColor=0a0a0a)](data/grok-trading-bots.json)
-[![Links checked](https://img.shields.io/badge/links_checked-2026--12--14-00c972?style=flat-square&labelColor=0a0a0a)](#how-the-list-is-built)
+[![Bots](https://img.shields.io/badge/bots-371-f3f3f1?style=flat-square&labelColor=0a0a0a)](data/grok-trading-bots.json)
+[![Links checked](https://img.shields.io/badge/links_checked-2026--12--15-00c972?style=flat-square&labelColor=0a0a0a)](#how-the-list-is-built)
 [![Data license](https://img.shields.io/badge/data-CC0--1.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 [![Website](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=flat-square&labelColor=0a0a0a)](https://grokbots.trade)
 
-**[Trade memecoins and perps on Fomo](https://fomo.family/r/savipww)** · **[Prediction markets on Polymarket](https://polymarket.com/?r=grokbots)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[AI trading desk for every model](https://aidesk.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
+**[Trade on Pump](https://pump.fun/join/savipww)** · **[Trade on fomo](https://fomo.family/r/savipww)** · **[Prediction markets on Polymarket](https://polymarket.com/?r=grokbots)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[AI trading desk for every model](https://aidesk.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
 
 </div>
 
@@ -22,7 +22,7 @@ Every link checked. Every bot labeled by how it trades.
 
 | | Mode | Bots | What it means |
 |:-:|---|:-:|---|
-| 🟢 | **Research only** | 263 | Reads and reports. Never places a trade. |
+| 🟢 | **Research only** | 262 | Reads and reports. Never places a trade. |
 | 🔵 | **Paper trading** | 32 | Trades a practice account, no real money. |
 | 🟡 | **You approve** | 34 | Suggests trades. You place or approve each one. |
 | 🔴 | **Trades on its own** | 43 | Places real trades by itself. Start small. |
@@ -40,9 +40,9 @@ Every link checked. Every bot labeled by how it trades.
 | [Chart setups](#chart-setups) | 40 | 4 | 6 | 0 | **50** |
 | [Risk & journals](#risk--journals) | 26 | 1 | 1 | 0 | **28** |
 | [Backtests & call checks](#backtests--call-checks) | 11 | 3 | 0 | 0 | **14** |
-| [News & sentiment](#news--sentiment) | 113 | 0 | 0 | 0 | **113** |
+| [News & sentiment](#news--sentiment) | 112 | 0 | 0 | 0 | **112** |
 | [Full desks](#full-desks) | 7 | 12 | 2 | 1 | **22** |
-| **All kinds** | **263** | **32** | **34** | **43** | **372** |
+| **All kinds** | **262** | **32** | **34** | **43** | **371** |
 
 </details>
 
@@ -51,17 +51,17 @@ Every link checked. Every bot labeled by how it trades.
 
 ## Let Grok Bot pick your 10
 
-Don't scroll 372 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
+Don't scroll 371 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
 
 ## Where to trade
 
-The memecoin and perps bots here need an exchange account. I trade on Fomo: memecoins and perps in one app. No account yet? [Sign up through this link](https://fomo.family/r/savipww) first, then add the bots: 10% off trading fees for life (0.45% instead of 0.50%, if you sign up through it before your first trade).
+The memecoin and perps bots here need an exchange account. Memecoins and perps trade on Pump or fomo, pick the one you like. No account yet? Sign up through [Pump](https://pump.fun/join/savipww) or [fomo](https://fomo.family/r/savipww) first, then add the bots: 10% off trading fees for life (0.45% instead of 0.50%, if you sign up through it before your first trade).
 
 The prediction market bots work with Polymarket. No account yet? [Sign up on Polymarket through this link](https://polymarket.com/?r=grokbots) first. Limit orders pay zero fees on Polymarket.
 
 ## The list
 
-[Memecoins & on-chain](#memecoins--on-chain) <sub>52</sub> · [Perps & crypto](#perps--crypto) <sub>59</sub> · [Prediction markets & odds](#prediction-markets--odds) <sub>34</sub> · [Chart setups](#chart-setups) <sub>50</sub> · [Risk & journals](#risk--journals) <sub>28</sub> · [Backtests & call checks](#backtests--call-checks) <sub>14</sub> · [News & sentiment](#news--sentiment) <sub>113</sub> · [Full desks](#full-desks) <sub>22</sub>
+[Memecoins & on-chain](#memecoins--on-chain) <sub>52</sub> · [Perps & crypto](#perps--crypto) <sub>59</sub> · [Prediction markets & odds](#prediction-markets--odds) <sub>34</sub> · [Chart setups](#chart-setups) <sub>50</sub> · [Risk & journals](#risk--journals) <sub>28</sub> · [Backtests & call checks](#backtests--call-checks) <sub>14</sub> · [News & sentiment](#news--sentiment) <sub>112</sub> · [Full desks](#full-desks) <sub>22</sub>
 
 ### Memecoins & on-chain
 
@@ -356,7 +356,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 
 ### News & sentiment
 
-<sub>113 bots · also at <a href="https://grokbots.trade/news-sentiment-grok-bots">grokbots.trade/news-sentiment-grok-bots</a></sub>
+<sub>112 bots · also at <a href="https://grokbots.trade/news-sentiment-grok-bots">grokbots.trade/news-sentiment-grok-bots</a></sub>
 
 | Bot | How it trades | What it does |
 |---|---|---|
@@ -377,7 +377,6 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 | <img src="assets/faces/market-research.svg" width="32" height="32" align="left" alt="">**[Market Research](https://x.ai/bot/t1l_On1VtkMYddCu5MqQB)**<br><sub>by Capital EyeMotors</sub> | 🟢&nbsp;Research&nbsp;only | A research-only assistant that reads your X account, public wires and primary sources for your topics and watchlist, and writes... |
 | <img src="assets/faces/markets-digest.svg" width="32" height="32" align="left" alt="">**[Markets Digest](https://x.ai/bot/dqRd0b5Tl61lVkjtP6OrY)**<br><sub>by Mark 篠崎</sub> | 🟢&nbsp;Research&nbsp;only | Weekday morning and evening markets news digests in plain language,  sourced stories, no repeats between the two runs. |
 | <img src="assets/faces/news.svg" width="32" height="32" align="left" alt="">**[News](https://x.ai/bot/-Q6NUVktJo7EBMLb9Y3xw)**<br><sub>by dfer2dfer</sub> | 🟢&nbsp;Research&nbsp;only | Global news and markets briefings with tracked predictions and long-term trend forecasts. For anyone who wants cited international... |
-| <img src="assets/faces/news-bot.svg" width="32" height="32" align="left" alt="">**[News Bot](https://x.ai/bot/q4oVF0beUcMxwVZzHz_Nl)**<br><sub>by David Duong</sub> | 🟢&nbsp;Research&nbsp;only | Weekday tech and markets news bot. Builds a newsletter-style PDF briefing and uploads it to Google Drive. |
 | <img src="assets/faces/news-feed.svg" width="32" height="32" align="left" alt="">**[News Feed](https://x.ai/bot/ERa5jibQitS0Q9xDpEpeL)**<br><sub>by Avid</sub> | 🟢&nbsp;Research&nbsp;only | Watches the X accounts and RSS feeds you choose and posts a short, deduplicated news brief in chat every 15 minutes. Read-only, built for... |
 | <img src="assets/faces/news-monitor.svg" width="32" height="32" align="left" alt="">**[News Monitor](https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G)**<br><sub>by Ethan De Cohen</sub> | 🟢&nbsp;Research&nbsp;only | A read-only news and sentiment desk for a crypto and equity trading desk. It verifies headlines by source tier, flags structural catalysts... |
 | <img src="assets/faces/newsletter-editor.svg" width="32" height="32" align="left" alt="">**[Newsletter Editor](https://x.ai/bot/FY3fh36XzhLj8G_ZPKfyN)**<br><sub>by Spinerazor \| o0🐸0o</sub> | 🟢&nbsp;Research&nbsp;only | Writes a daily, data-backed X Article newsletter for any crypto token you choose, plus optional morning and evening crypto market snapshots. |
@@ -530,6 +529,6 @@ Missing a bot, or one is mislabeled? [Open an issue](../../issues/new) with its 
 
 ## License
 
-Our curation (kinds, modes, link checks): [CC0-1.0](LICENSE). Bot names, descriptions and faces belong to their authors and to xAI, quoted to identify each bot, and are not covered by CC0. This list is not affiliated with xAI. Fomo and Polymarket links are the author's referral links. Not financial advice.
+Our curation (kinds, modes, link checks): [CC0-1.0](LICENSE). Bot names, descriptions and faces belong to their authors and to xAI, quoted to identify each bot, and are not covered by CC0. This list is not affiliated with xAI. fomo and Polymarket links are the author's referral links. Not financial advice.
 
 <div align="center"><sub>Made by <a href="https://x.com/savipww">savipww</a> · <a href="https://grokbots.trade">grokbots.trade</a></sub></div>
