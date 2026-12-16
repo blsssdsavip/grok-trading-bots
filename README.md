@@ -12,7 +12,7 @@ Every link checked. Every bot labeled by how it trades.
 [![Data license](https://img.shields.io/badge/data-CC0--1.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 [![Website](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=flat-square&labelColor=0a0a0a)](https://grokbots.trade)
 
-**[Trade on Pump](https://pump.fun/join/savipww)** · **[Trade on fomo](https://fomo.family/r/savipww)** · **[Prediction markets on Polymarket](https://polymarket.com/?r=grokbots)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[AI trading desk for every model](https://aidesk.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
+**[Trade on Pump](https://pump.fun/join/savipww)** · **[Trade on fomo](https://fomo.family/r/savipww)** · **[Prediction markets on Polymarket](https://polymarket.com/?via=savip)** · **[Browse on grokbots.trade](https://grokbots.trade)** · **[AI trading desk for every model](https://aidesk.trade)** · **[Plain-text list for Grok](https://grokbots.trade/list)** · **[Are they safe?](https://grokbots.trade/safety)** · **[JSON](data/grok-trading-bots.json)** · **[CSV](data/grok-trading-bots.csv)**
 
 </div>
 
@@ -57,7 +57,7 @@ Don't scroll 371 bots. Copy the prompt from [grokbots.trade](https://grokbots.tr
 
 The memecoin and perps bots here need an exchange account. Memecoins and perps trade on Pump or fomo, pick the one you like. No account yet? Sign up through [Pump](https://pump.fun/join/savipww) or [fomo](https://fomo.family/r/savipww) first, then add the bots: 10% off trading fees for life (0.45% instead of 0.50%, if you sign up through it before your first trade).
 
-The prediction market bots work with Polymarket. No account yet? [Sign up on Polymarket through this link](https://polymarket.com/?r=grokbots) first. Limit orders pay zero fees on Polymarket.
+The prediction market bots work with Polymarket. No account yet? [Sign up on Polymarket through this link](https://polymarket.com/?via=savip) first. Limit orders pay zero fees on Polymarket.
 
 ## The list
 
