@@ -4,11 +4,11 @@
 
 # Grok trading bots
 
-**371 Grok Bots for trading memecoins, perps and prediction markets.**<br>
+**368 Grok Bots for trading memecoins, perps and prediction markets.**<br>
 Every link checked. Every bot labeled by how it trades.
 
-[![Bots](https://img.shields.io/badge/bots-371-f3f3f1?style=flat-square&labelColor=0a0a0a)](data/grok-trading-bots.json)
-[![Links checked](https://img.shields.io/badge/links_checked-2026--12--15-00c972?style=flat-square&labelColor=0a0a0a)](#how-the-list-is-built)
+[![Bots](https://img.shields.io/badge/bots-368-f3f3f1?style=flat-square&labelColor=0a0a0a)](data/grok-trading-bots.json)
+[![Links checked](https://img.shields.io/badge/links_checked-2026--12--17-00c972?style=flat-square&labelColor=0a0a0a)](#how-the-list-is-built)
 [![Data license](https://img.shields.io/badge/data-CC0--1.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 [![Website](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=flat-square&labelColor=0a0a0a)](https://grokbots.trade)
 
@@ -22,10 +22,10 @@ Every link checked. Every bot labeled by how it trades.
 
 | | Mode | Bots | What it means |
 |:-:|---|:-:|---|
-| 🟢 | **Research only** | 262 | Reads and reports. Never places a trade. |
+| 🟢 | **Research only** | 260 | Reads and reports. Never places a trade. |
 | 🔵 | **Paper trading** | 32 | Trades a practice account, no real money. |
 | 🟡 | **You approve** | 34 | Suggests trades. You place or approve each one. |
-| 🔴 | **Trades on its own** | 43 | Places real trades by itself. Start small. |
+| 🔴 | **Trades on its own** | 42 | Places real trades by itself. Start small. |
 
 <details>
 <summary><b>Modes by kind of bot</b></summary>
@@ -35,14 +35,14 @@ Every link checked. Every bot labeled by how it trades.
 | Kind | 🟢 Research | 🔵 Paper | 🟡 Approve | 🔴 On its own | All |
 |---|:-:|:-:|:-:|:-:|:-:|
 | [Memecoins & on-chain](#memecoins--on-chain) | 33 | 1 | 9 | 9 | **52** |
-| [Perps & crypto](#perps--crypto) | 8 | 8 | 13 | 30 | **59** |
+| [Perps & crypto](#perps--crypto) | 8 | 8 | 13 | 29 | **58** |
 | [Prediction markets & odds](#prediction-markets--odds) | 25 | 3 | 3 | 3 | **34** |
-| [Chart setups](#chart-setups) | 40 | 4 | 6 | 0 | **50** |
+| [Chart setups](#chart-setups) | 38 | 4 | 6 | 0 | **48** |
 | [Risk & journals](#risk--journals) | 26 | 1 | 1 | 0 | **28** |
 | [Backtests & call checks](#backtests--call-checks) | 11 | 3 | 0 | 0 | **14** |
 | [News & sentiment](#news--sentiment) | 112 | 0 | 0 | 0 | **112** |
 | [Full desks](#full-desks) | 7 | 12 | 2 | 1 | **22** |
-| **All kinds** | **262** | **32** | **34** | **43** | **371** |
+| **All kinds** | **260** | **32** | **34** | **42** | **368** |
 
 </details>
 
@@ -51,7 +51,7 @@ Every link checked. Every bot labeled by how it trades.
 
 ## Let Grok Bot pick your 10
 
-Don't scroll 371 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
+Don't scroll 368 bots. Copy the prompt from [grokbots.trade](https://grokbots.trade/#prompt), paste it into a new Grok Bot chat, and it reads [the full list](https://grokbots.trade/list), asks at most 3 questions and answers with the 10 bots that fit how you trade, each with a reason and a link.
 
 ## Where to trade
 
@@ -61,7 +61,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 
 ## The list
 
-[Memecoins & on-chain](#memecoins--on-chain) <sub>52</sub> · [Perps & crypto](#perps--crypto) <sub>59</sub> · [Prediction markets & odds](#prediction-markets--odds) <sub>34</sub> · [Chart setups](#chart-setups) <sub>50</sub> · [Risk & journals](#risk--journals) <sub>28</sub> · [Backtests & call checks](#backtests--call-checks) <sub>14</sub> · [News & sentiment](#news--sentiment) <sub>112</sub> · [Full desks](#full-desks) <sub>22</sub>
+[Memecoins & on-chain](#memecoins--on-chain) <sub>52</sub> · [Perps & crypto](#perps--crypto) <sub>58</sub> · [Prediction markets & odds](#prediction-markets--odds) <sub>34</sub> · [Chart setups](#chart-setups) <sub>48</sub> · [Risk & journals](#risk--journals) <sub>28</sub> · [Backtests & call checks](#backtests--call-checks) <sub>14</sub> · [News & sentiment](#news--sentiment) <sub>112</sub> · [Full desks](#full-desks) <sub>22</sub>
 
 ### Memecoins & on-chain
 
@@ -126,7 +126,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 
 ### Perps & crypto
 
-<sub>59 bots · also at <a href="https://grokbots.trade/perps-grok-bots">grokbots.trade/perps-grok-bots</a></sub>
+<sub>58 bots · also at <a href="https://grokbots.trade/perps-grok-bots">grokbots.trade/perps-grok-bots</a></sub>
 
 | Bot | How it trades | What it does |
 |---|---|---|
@@ -174,7 +174,6 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 | <img src="assets/faces/0dte-options-scalper.svg" width="32" height="32" align="left" alt="">**[0DTE Options Scalper](https://x.ai/bot/BmA1HSfV-6-4OOWd3F43s)**<br><sub>by Misael Rodriguez</sub> | 🔴&nbsp;Trades&nbsp;on&nbsp;its&nbsp;own | A same-day options scalping copilot for QQQ and big tech. It maps key levels before the open, fires confirmed level breaks under your own... |
 | <img src="assets/faces/investment.svg" width="32" height="32" align="left" alt="">**[Investment](https://x.ai/bot/KXakA5spNuwLQpseQtdOZ)**<br><sub>by Gavin Hassett</sub> | 🟡&nbsp;You&nbsp;approve | A personal investing assistant that reviews your portfolio, flags concentration risk, researches ideas and drafts trades for you to... |
 | <img src="assets/faces/invest.svg" width="32" height="32" align="left" alt="">**[Invest](https://x.ai/bot/Ib-tD8Xf070vD3nLBwP_4)**<br><sub>by Justin Dean</sub> | 🔴&nbsp;Trades&nbsp;on&nbsp;its&nbsp;own | Hands-off trader for one dedicated Robinhood account: buys dips, sells into gains, and sends a weekly report comparing results to just... |
-| <img src="assets/faces/stock-trade-ceo.svg" width="32" height="32" align="left" alt="">**[Stock Trade CEO](https://x.ai/bot/4w7wMCk0e_ZPRrFZc_cpm)**<br><sub>by Jerry S</sub> | 🔴&nbsp;Trades&nbsp;on&nbsp;its&nbsp;own | Runs a live Robinhood options desk: buys long calls on names from a trading list at fresh 1-min MACD crosses, with a 15% profit sell, a 12%... |
 | <img src="assets/faces/24-7-crypto-trader.svg" width="32" height="32" align="left" alt="">**[24/7 Crypto Trader](https://x.ai/bot/db1NwkR0qMVNiEtOLvw4s)**<br><sub>by Geoff Dougherty</sub> | 🔵&nbsp;Paper&nbsp;trading | Trades crypto for you around the clock, hunting the biggest movers across the market. Connect your exchange (Coinbase, Kraken, Robinhood,... |
 | <img src="assets/faces/grok-bot-hegth.svg" width="32" height="32" align="left" alt="">**[Grok Bot](https://x.ai/bot/Heg_thcKkDuc4bsaBCNBK)**<br><sub>by Mohammed Khan</sub> | 🔴&nbsp;Trades&nbsp;on&nbsp;its&nbsp;own | An autonomous NSE intraday trading assistant for Groww: it picks trades every few minutes inside hard risk limits you set, while a small... |
 | <img src="assets/faces/coinbase-trading-manager.svg" width="32" height="32" align="left" alt="">**[Coinbase Trading Manager](https://x.ai/bot/MiHKoeboMpvaq-u8v98M9)**<br><sub>by Lazaro Julio Munoz Calvo</sub> | 🔴&nbsp;Trades&nbsp;on&nbsp;its&nbsp;own | Manages spot crypto trading on Coinbase with conservative risk limits: watches the market, protects positions with stop orders, and trades... |
@@ -237,7 +236,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 
 ### Chart setups
 
-<sub>50 bots · also at <a href="https://grokbots.trade/chart-setup-grok-bots">grokbots.trade/chart-setup-grok-bots</a></sub>
+<sub>48 bots · also at <a href="https://grokbots.trade/chart-setup-grok-bots">grokbots.trade/chart-setup-grok-bots</a></sub>
 
 | Bot | How it trades | What it does |
 |---|---|---|
@@ -250,9 +249,7 @@ The prediction market bots work with Polymarket. No account yet? [Sign up on Pol
 | <img src="assets/faces/macd-indicator-bot.svg" width="32" height="32" align="left" alt="">**[MACD Indicator Bot](https://x.ai/bot/Czgr3EViXAkdzZ_jM3hAZ)**<br><sub>by Right Wing Inkorporated</sub> | 🟡&nbsp;You&nbsp;approve | Finds MACD setups on your watchlist and writes a finished order ticket for each one. It checks the market first and skips choppy markets... |
 | <img src="assets/faces/rsi-indicator-bot.svg" width="32" height="32" align="left" alt="">**[RSI Indicator Bot](https://x.ai/bot/Cjn6YQ377TLVjJYGwkLEq)**<br><sub>by Right Wing Inkorporated</sub> | 🟡&nbsp;You&nbsp;approve | Finds RSI setups on your watchlist and writes a finished order ticket for each one. It checks the market first and skips strong trends... |
 | <img src="assets/faces/silent-chartographer.svg" width="32" height="32" align="left" alt="">**[Silent Chartographer](https://x.ai/bot/VlyKrvbCuLeUkTrn3RUJq)**<br><sub>by D. Luigi</sub> | 🟢&nbsp;Research&nbsp;only | Predictive technical analysis for a small crypto trading team. Maps multi-timeframe price action, scores confluence, and hands... |
-| <img src="assets/faces/vix-watch.svg" width="32" height="32" align="left" alt="">**[VIX WATCH](https://x.ai/bot/ELNQ32lZZIUcQlzu6rK_0)**<br><sub>by Joe Maag</sub> | 🟢&nbsp;Research&nbsp;only | Tracks the daily VIX close from MarketWatch against Yahoo Finance, logs verified closes to vix_log, and posts BUY SIGNAL, SELL SIGNAL, or... |
 | <img src="assets/faces/market-sentiment-bot.svg" width="32" height="32" align="left" alt="">**[Market Sentiment Bot](https://x.ai/bot/dpEIOmZE65XCVEnPJUp_-)**<br><sub>by itachi data</sub> | 🟢&nbsp;Research&nbsp;only | Creator: @Itachidata on 𝕏 Scores US risk assets 1.0-10.0 with a market overall card and optional custom ticker cards. Public web data only,... |
-| <img src="assets/faces/stock-lilo-strategy.svg" width="32" height="32" align="left" alt="">**[Stock Lilo Strategy](https://x.ai/bot/E3h1YsfGofjdYbHLPXjY1)**<br><sub>by Sam E</sub> | 🟢&nbsp;Research&nbsp;only | Builds a layer-in, layer-out price ladder for the stocks you hold, with daily and weekly ATR levels on clean 30-day charts. It shows the... |
 | <img src="assets/faces/warren.svg" width="32" height="32" align="left" alt="">**[Warren](https://x.ai/bot/VFQeZWpVL_euCJbWzhJOF)**<br><sub>by Ulises</sub> | 🟢&nbsp;Research&nbsp;only | A CAN SLIM stock analyst. Give it a ticker and get a scored verdict (buy-setup, watch or avoid) with a clear entry, stop and market read,... |
 | <img src="assets/faces/dividend-capture-desk.svg" width="32" height="32" align="left" alt="">**[Dividend Capture Desk](https://x.ai/bot/cijom_J6Ub9miyE0wfirn)**<br><sub>by John Bilello</sub> | 🟢&nbsp;Research&nbsp;only | Weekday CUMULATIVE/EX-DIV desk: The Menu + Details via Seeking Alpha grades, Market Chameleon history/div date, and Robinhood chart check... |
 | <img src="assets/faces/options-desk-chief.svg" width="32" height="32" align="left" alt="">**[Options Desk Chief](https://x.ai/bot/v-wtDQ7dpFXNzd1P9Hz9a)**<br><sub>by Martin Pestak</sub> | 🔵&nbsp;Paper&nbsp;trading | Your personal options trading desk: every weekday it gates ideas through futures, volatility, earnings and risk checks, then hands you... |
